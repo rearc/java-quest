@@ -1,0 +1,833 @@
+id;name;city;state;zip;capacity
+36;Leonidoff Field;Poughkeepsie;NY;12601;5000
+150;Jack Coffey Field;Bronx;NY;;7000
+218;FIU Stadium;Miami;FL;33199;20000
+347;Camp Randall Stadium;Madison;WI;53711;80321
+453;Robertson Stadium;Houston;TX;77004;32000
+477;Los Angeles Memorial Coliseum;Los Angeles;CA;90089;77500
+499;Cotton Bowl;Dallas;TX;75210;92100
+538;StubHub Center;Carson;CA;92620;27000
+587;Rice-Eccles Stadium;Salt Lake City;UT;84112;51444
+716;Torero Stadium;San Diego;CA;92111;6000
+717;Villanova Stadium;Villanova;PA;19085;12500
+721;Bobby Dodd Stadium;Atlanta;GA;30332;55000
+844;Stambaugh Stadium;Youngstown;OH;44502;20630
+980;Benedetti-Wehrli Stadium;Naperville;IL;60540;4839
+1027;Alex G. Spanos Stadium;San Luis Obispo;CA;93405;11075
+1056;Rose Bowl;Pasadena;CA;90095;88565
+1400;Toyota Stadium;Frisco;TX;75033;20500
+1905;DakotaDome;Vermillion;SD;57069;9100
+1930;Holt Arena;Pocatello;ID;83201;12000
+1964;JMA Wireless Dome;Syracuse;NY;13244;49057
+2023;Walkup Skydome;Flagstaff;AZ;86001;10000
+2031;Pitbull Stadium;Miami;FL;;0
+2068;E. Claiborne Robins Stadium;Richmond;VA;23173;8217
+3459;Red Bull Arena;Harrison;NJ;;0
+3485;Providence Park;Portland;OR;97205;19566
+3486;Children's Mercy Park;Kansas City;KS;66111;18467
+3491;RFK Stadium;Washington;DC;20003;45596
+3493;Caesars Superdome;New Orleans;LA;70112;73000
+3494;The Dome at America's Center;Saint Louis;MO;63103;66000
+3495;Georgia Dome;Atlanta;GA;39901;74228
+3504;Aviva Stadium;Dublin;;;51700
+3558;Michigan Stadium;Ann Arbor;MI;48109;107601
+3597;Alumni Memorial Field;Lexington;VA;24450;10000
+3599;Ace W. Mumford Stadium;Baton Rouge;LA;70807;28500
+3600;Tom Adams Field;Detroit;MI;48207;6439
+3601;Aggie Memorial Stadium;Las Cruces;NM;88003;28853
+3602;Aggie Stadium;Davis;CA;95616;10743
+3603;Aggie Stadium;Greensboro;NC;27411;21500
+3604;Alamodome;San Antonio;TX;78299;36582
+3605;Alerus Center;Grand Forks;ND;58201;12283
+3606;Scheels Field at Nemzek Stadium;Moorhead;MN;;5000
+3607;Alfond Stadium;Orono;ME;"4469 ";10000
+3608;Allen E. Paulson Stadium;Statesboro;GA;30460;25000
+3609;Allgood-Bailey Stadium;Rolla;MO;65401;8000
+3610;Aloha Stadium;Honolulu;HI;96818;50000
+3611;Alumni Field (MA);Leicester;MA;28748;1000
+3612;Alumni Memorial Stadium (NC);Salisbury;NC;28144;6000
+3613;Alumni Stadium;Dover;DE;19901;7193
+3614;Alumni Stadium (IN);Hanover;IN;;4000
+3615;Alumni Stadium (Chestnut Hill, MA);Chestnut Hill;MA;"2467 ";44500
+3616;Amon G. Carter Stadium;Fort Worth;TX;76129;46000
+3617;Andy Kerr Stadium;Hamilton;NY;13346;10221
+3618;Apprentice Field;Newport News;VA;23607;800
+3619;Arizona Stadium;Tucson;AZ;85721;50782
+3620;Armstrong Stadium;Hampton;VA;23669;12000
+3621;Arnold Field (PA);Annville;PA;17003;2000
+3622;GEHA Field at Arrowhead Stadium;Kansas City;MO;64129;76416
+3623;Arthur J. Rooney Athletic Field;Pittsburgh;PA;15282;2200
+3624;Arute Field;New Britain;CT;"6053 ";5500
+3625;Centennial Bank Stadium;Jonesboro;AR;72404;30382
+3626;Autzen Stadium;Eugene;OR;97401;54000
+3627;Bailey Memorial Stadium;Clinton;SC;29325;6500
+3628;Bank of America Stadium;Charlotte;NC;28202;73778
+3629;Barker-Lane Stadium;Buies Creek;NC;27506;5500
+3630;Allegacy Federal Credit Union Stadium;Winston-Salem;NC;27105;31500
+3631;BBVA Compass Stadium;Houston;TX;77003;22000
+3632;Beaver Stadium;University Park;PA;16802;106572
+3633;Ben Altamirano Field;Silver City;NM;88062;3000
+3634;Ben Hill Griffin Stadium;Gainesville;FL;32653;88548
+3635;Bill Buxton Stadium;Indianola;IA;50125;5000
+3636;Bill Snyder Family Stadium;Manhattan;KS;66502;50000
+3637;Bishop John M. D'Arcy Stadium;Fort Wayne;IN;;0
+3638;MDU Resources Community Bowl;Bismarck;ND;;6000
+3639;Blackshear Stadium;Prairie View;TX;77445;15000
+3640;Blackstock Stadium;Greencastle;IN;46135;3000
+3641;Blakeslee Stadium;Mankato;MN;56001;7000
+3642;Bobcat Stadium (MD);Frostburg;MD;21532;4000
+3643;Bobcat Stadium;Bozeman;MT;59718;17000
+3644;Bobcat Stadium (TX);San Marcos;TX;78666;30000
+3645;Bolstorff Field;Forest City;IA;50436;0
+3646;Boone Pickens Stadium;Stillwater;OK;74078;55509
+3647;Elliott T. Bowers Stadium;Huntsville;TX;77340;14000
+3649;Bowman Gray Stadium;Winston-Salem;NC;27107;17000
+3650;Bragg Memorial Stadium;Tallahassee;FL;32307;25500
+3651;Bridgeforth Stadium;Harrisonburg;VA;22807;24877
+3652;FBC Mortgage Stadium;Orlando;FL;32816;44206
+3653;Albertsons Stadium;Boise;ID;83725;36387
+3654;Brooks Stadium (SC);Conway;SC;29528;21000
+3655;Brown Field;Valparaiso;IN;46383;5000
+3656;Brown Stadium;Providence;RI;"2912 ";20000
+3657;Bryant-Denny Stadium;Tuscaloosa;AL;35487;101821
+3658;Buccaneer Field;North Charleston;SC;29406;4000
+3659;Bulldog Stadium (NE);Seward;NE;;0
+3660;Valley Children's Stadium;Fresno;CA;93740;41031
+3661;Bulldog Stadium;Smithfield;RI;93710;4400
+3662;AmFirst Stadium;Jacksonville;AL;36265;24000
+3663;Burke-Tarr Stadium;Jefferson City;TN;;6500
+3664;Butler Bowl;Indianapolis;IN;46721;5647
+3665;SECU Stadium;College Park;MD;20742;51802
+3666;Cajun Field;Lafayette;LA;70506;41426
+3667;Callaghan Stadium;Princeton;WV;24740;2000
+3668;Campus Field;Fairfield;CT;"6825 ";3334
+3670;Carter-Finley Stadium;Raleigh;NC;27695;58000
+3671;Case Field;Cleveland;OH;85099;2400
+3673;Lumen Field;Seattle;WA;98134;69000
+3674;Chapman Stadium;Tulsa;OK;74194;30000
+3675;Charles A. Gaetano Stadium;Utica;NY;13501;1200
+3676;Christy Mathewson-Memorial Stadium;Lewisburg;PA;17837;13100
+3677;Chuck Noll Field;Latrobe;PA;15650;1050
+3678;City Stadium (VA);Lynchburg;VA;24501;0
+3681;Coffey Field;The Bronx;NY;10458;7000
+3683;Kroger Field;Lexington;KY;40506;61000
+3684;Citrus Stadium;Azusa;CA;91702;10000
+3685;Coughlin-Alumni Stadium;Brookings;SD;57007;16700
+3686;Cowboy Stadium;Lake Charles;LA;70607;17610
+3687;AT&T Stadium;Arlington;TX;76011;100000
+3688;Wildcat Stadium;Durham;NH;"3824 ";11015
+3689;Cramton Bowl;Montgomery;AL;36101;25000
+3690;Charles L. Currier Memorial Field;Plymouth;NH;;3000
+3691;D. B. Milne Field;Jacksonville;FL;32211;5000
+3693;Davis Wade Stadium;Starkville;MS;39762;61337
+3694;DeGol Field;Loretto;PA;15940;3500
+3695;Delaware Stadium;Newark;DE;19713;22000
+3696;Dix Stadium;Kent;OH;44242;25319
+3697;Doak Campbell Stadium;Tallahassee;FL;32306;67277
+3698;Donnell Stadium;Findlay;OH;45840;7500
+3699;Dowdy-Ficklen Stadium;Greenville;NC;27858;50000
+3700;Doyt L. Perry Stadium;Bowling Green;OH;43403;24000
+3701;Drake Stadium;Des Moines;IA;50311;14557
+3702;Durham County Memorial Stadium;Durham;NC;27701;8500
+3703;Durham County Stadium;Raleigh;NC;27601;0
+3704;E. J. Whitmire Stadium;Cullowhee;NC;28723;13742
+3705;Earl Kitchings Stadium;Jacksonville;FL;32209;8000
+3706;Eccles Coliseum;Cedar City;UT;84720;10000
+3709;Hempstead Stadium;Beverly;MA;26253;3000
+3710;Ernest W. Spangler Stadium;Boiling Springs;NC;28152;9000
+3711;Estes Stadium;Conway;AR;72035;10000
+3712;EverBank Stadium;Jacksonville;FL;32022;67858
+3713;Falcon Stadium;Colorado Springs;CO;80840;46692
+3714;Fargodome;Fargo;ND;51802;18700
+3715;FAU Stadium;Boca Raton;FL;33499;29419
+3716;"Stewart """"Red"""" Faught Stadium";Franklin;IN;92620;4000
+3717;Edwin Fauver Stadium;Rochester;NY;14617;5111
+3718;Tom Benson Hall of Fame Stadium;Canton;OH;;23000
+3719;Northwest Stadium;Landover;MD;20785;82000
+3720;Finley Stadium;Chattanooga;TN;37403;20668
+3721;Fisher Field;Easton;PA;18042;13132
+3722;Fitton Field;Worcester;MA;"1601 ";23500
+3723;QU Stadium;Quincy;IL;62301;3000
+3724;Floyd Casey Stadium;Waco;TX;76798;50000
+3725;"Johnny ""Red"" Floyd Stadium";Murfreesboro;TN;37132;30788
+3726;Folsom Field;Boulder;CO;80309;50183
+3727;Ford Field;Detroit;MI;48226;64500
+3728;Terry Fox Field;Burnaby;BC;27616;2500
+3729;"Frank ""Muddy"" Waters Stadium";Hillsdale;MI;66036;8500
+3730;Franklin Field;Philadelphia;PA;19104;52593
+3731;Frost-Kalnow Stadium;Tiffin;OH;44883;4500
+3733;Garcelon Field;Lewiston;ME;04240;3500
+3734;Gayle and Tom Benson Stadium;San Antonio;TX;78209;6000
+3735;Gerald J. Ford Stadium;University Park;TX;75275;32000
+3737;Gibbs Stadium;Spartanburg;SC;29303;13000
+3738;Gillette Stadium;Foxborough;MA;"2035 ";68756
+3739;Glass Bowl;Toledo;OH;43606;26038
+3740;Golden Lion Stadium;Pine Bluff;AR;71601;16000
+3741;Goodman Stadium;Bethlehem;PA;18015;16000
+3742;Governors Stadium;Clarksville;TN;37040;10100
+3744;Hancock Stadium;Normal;IL;61761;15000
+3745;Greater Zion Stadium;Saint George;UT;84771;10500
+3746;Hanson Field;Macomb;IL;61455;16368
+3747;Hantz Stadium;Midland;MI;65565;2500
+3748;Graham Stadium;Martin;TN;38238;7500
+3749;Hunter Stadium;Saint Charles;MO;63301;7450
+3750;Harvard Stadium;Boston;MA;"2134 ";30323
+3752;Acrisure Stadium;Pittsburgh;PA;15260;68400
+3754;High Point Solutions Stadium;Piscataway;NJ;"8854 ";52454
+3755;Ray and Sue Smith Stadium;Holland;MI;49423;5300
+3756;Homer Bryce Stadium;Nacogdoches;TX;75961;14575
+3757;Hornet Stadium;Sacramento;CA;95819;21195
+3758;Houck Stadium;Cape Girardeau;MO;63701;11015
+3760;Hubert Jack Stadium;Lock Haven;PA;;3500
+3761;Sonny Lubick Field at Hughes Stadium;Fort Collins;CO;80526;34400
+3762;Hughes Stadium;Baltimore;MD;80521;10000
+3764;Huskie Stadium;DeKalb;IL;60115;23595
+3765;Husky Stadium;Seattle;WA;98195;70138
+3766;Independence Stadium;Shreveport;FL;71107;52000
+3767;Indian Bowl;Muskogee;OK;74401;0
+3768;InfoCision Stadium;Akron;OH;44399;30000
+3769;Jack Britt Memorial Stadium;Painesville;OH;44077;3000
+3770;Jack Miller Stadium;Ashland;OH;;6000
+3771;Jack Spinks Stadium;Lorman;MS;39096;22500
+3772;Jack Trice Stadium;Ames;IA;50011;61500
+3774;Jayne Stadium;Morehead;KY;40351;10000
+3775;Joan C. Edwards Stadium;Huntington;WV;25755;38016
+3776;Joe Aillet Stadium;Ruston;LA;71272;28019
+3777;Joe Walton Stadium;Moon Township;PA;15108;3000
+3778;John F. Kennedy Stadium;Springfield;MO;19148;5200
+3779;Manning Field at John L. Guidry Stadium;Thibodaux;LA;70301;10500
+3781;Johnny Unitas Stadium;Towson;MD;21252;11200
+3782;Johnson Hagood Stadium;Charleston;SC;29403;11427
+3784;Jones AT&T Stadium;Lubbock;TX;79409;60454
+3785;Jordan-Hare Stadium;Auburn;AL;36849;87451
+3786;Kelly/Shorts Stadium;Mount Pleasant;MI;48859;30255
+3787;Kenan Stadium;Chapel Hill;NC;27515;50500
+3788;Kenneth P. LaValle Stadium;Stony Brook;NY;11790;12300
+3789;Kentucky Christian;Grayson;KY;;0
+3790;Kessler Field;West Long Branch;NJ;"7764 ";4000
+3791;Kibbie Dome;Moscow;ID;83843;16000
+3792;Kidd Brewer Stadium;Boone;NC;28608;30000
+3793;Kinnick Stadium;Iowa City;IA;52242;69250
+3794;Korb Field;South Euclid;OH;44121;0
+3795;Kyle Field;College Station;TX;77843;102733
+3796;Houchens Industries-L.T. Smith Stadium;Bowling Green;KY;42101;22113
+3797;Ladd Peebles Stadium;Mobile;AL;36695;33471
+3798;Lambeau Field;Greenbay;WI;54304;80735
+3799;Lane Stadium;Blacksburg;VA;24061;65632
+3800;Larry Wilcox Stadium;Atchison;KS;66749;2500
+3801;LaVell Edwards Stadium;Provo;UT;84602;63470
+3802;Lawrence A. Wien Stadium;Manhattan;NY;10034;17000
+3803;Legion Field;Birmingham;AL;35294;72000
+3804;Legions Field (FL);Lake Wales;FL;33885;0
+3805;Simmons Bank Liberty Stadium;Memphis;TN;38152;58325
+3806;Lincoln Financial Field;Philadelphia;PA;19122;69879
+3807;Lincoln Park Stadium;Forest Grove;OR;;0
+3808;Lincoln University Stadium;Lincoln University;PA;19352;5000
+3809;Louis Crews Stadium;Huntsville;AL;35810;21000
+3810;Nissan Stadium;Nashville;TN;37209;69143
+3811;Lubbers Stadium;Allendale;MI;49401;10444
+3812;Lucas Oil Stadium;Indianapolis;IN;46225;63000
+3813;"Luther ""Nick"" Jeralds Stadium";Fayetteville;NC;28304;5520
+3814;M&T Bank Stadium;Baltimore;MD;21230;71008
+3815;M. M. Roberts Stadium;Hattiesburg;MS;39402;36000
+3816;Mackay Stadium;Reno;NV;89557;27000
+3817;Malone Stadium;Monroe;LA;71209;30427
+3818;Malosky Stadium;Duluth;MN;55811;0
+3819;Bowditch Field;Framingham;MA;01702;5300
+3820;Gesa Field;Pullman;WA;99164;32952
+3823;Hardee-McGee Field;Sewanee;TN;37383;3000
+3824;Meade Stadium;Kingston;RI;"2881 ";8000
+3825;DATCU Stadium;Denton;TX;76210;30850
+3826;Memorial Field;Hanover;NH;"3755 ";11000
+3827;Memorial Stadium (Stephenville, TX);Stephenville;TX;;12000
+3829;Memorial Stadium;Terre Haute;IN;47809;12764
+3830;Memorial Stadium (Bloomington, IN);Bloomington;IN;47408;52656
+3831;California Memorial Stadium;Berkeley;CA;94720;62467
+3832;Memorial Stadium (Champaign, IL);Champaign;IL;61820;60670
+3833;Memorial Stadium;Lawrence;KS;66045;47000
+3834;Memorial Stadium (Lincoln, NE);Lincoln;NE;68588;85458
+3835;Memorial Stadium (Norman, OK);Norman;OK;73019;86112
+3836;Memorial Stadium (Clemson, SC);Clemson;SC;29634;81500
+3837;Memorial Stadium (Selma, AL);Selma;AL;36701;0
+3838;Memorial Stadium;Columbia;MO;65211;71168
+3839;MetLife Stadium;East Rutherford;NJ;"7073 ";82500
+3841;Michie Stadium;West Point;NY;10996;38000
+3842;Milan Puskar Stadium;Morgantown;WV;26507;60000
+3843;MLC Bowl;New Ulm;MN;56073;2500
+3844;Morris Field;Chicago;IL;;0
+3847;Cooper Field;Washington;DC;20007;3750
+3848;Multi-Sport Stadium;Worcester;MA;01613;1200
+3850;Municipal Stadium;Daytona Beach;FL;32114;10000
+3851;Mustang Stadium;Stevenson;MD;21153;3500
+3852;Navy-Marine Corps Memorial Stadium;Annapolis;MD;21402;34000
+3853;Neyland Stadium;Knoxville;TN;37996;102455
+3854;Nippert Stadium;Cincinnati;OH;45221;40000
+3855;Notre Dame Stadium;Notre Dame;IN;46556;80795
+3856;Nottingham Field;Greeley;CO;80639;8500
+3858;O'Brien Stadium;Charleston;IL;61920;10000
+3859;Offutt Field;Greensburg;PA;15601;5000
+3860;O'Harra Stadium;Rapid City;SD;57701;4000
+3861;Ohio Stadium;Columbus;OH;43210;102780
+3862;O'Kelly-Riddick Stadium;Durham;NC;27707;10000
+3864;Oliver C. Dawson Stadium;Orangeburg;SC;29115;22000
+3868;Paladin Stadium;Greenville;SC;29617;16000
+3869;Palmetto Ridge High School;Naples;FL;34102;0
+3870;Panther Stadium (OH);Columbus;OH;43216;1750
+3871;General Charles C. Krulak Stadium;Birmingham;AL;35202;1600
+3873;L&N Federal Credit Union Stadium;Louisville;KY;40292;60000
+3874;Paul Brown Stadium;Cincinnati;OH;45202;66515
+3875;Paul Laird Field;Durant;OK;74701;4100
+3876;Peden Stadium;Athens;OH;45701;24000
+3877;Pioneer Stadium;Alfred;NY;14802;1500
+3878;Plaster Sports Complex;Springfield;MO;65897;17337
+3879;TowneBank Stadium;Newport News;VA;23607;4200
+3880;Priest Field;Fulton;MO;65251;0
+3881;Princeton University Stadium;Princeton;NJ;"8540 ";27800
+3882;Provost Umphrey Stadium;Beaumont;TX;77705;16000
+3884;RAM Stadium;East Point;GA;;0
+3885;Harvey Randall Wickes Memorial Stadium;University Center;MI;48915;6800
+3886;Raymond James Stadium;Tampa;FL;33620;65828
+3887;Razorback Stadium;Fayetteville;AR;72702;80000
+3889;Reinhart Field;Bronx;NY;10465;3500
+3891;NRG Stadium;Houston;TX;77054;71995
+3892;Pratt & Whitney Stadium;East Hartford;CT;"6118 ";40000
+3893;Reser Stadium;Corvallis;OR;97331;43363
+3894;Rhodes Stadium;Elon;NC;77493;14000
+3895;Rice Stadium;Houston;TX;77251;47000
+3896;Rice-Totten Field;Itta Bena;MS;38941;10000
+3897;Richardson Stadium;Davidson;NC;28036;6000
+3900;Riverbank Stadium;Ann Arbor;MI;;0
+3901;Robert E. Williams Field;Buena Vista;VA;24416;0
+3902;Eddie Robinson Stadium;Grambling;LA;71245;19600
+3904;Rogers Stadium (VA);Petersburg;VA;23804;7909
+3905;Maverik Stadium;Logan;UT;84322;25513
+3906;Roos Field;Cheney;WA;99004;8500
+3907;Ross-Ade Stadium;West Lafayette;IN;47907;57282
+3908;Roy Kidd Stadium;Richmond;KY;40475;20000
+3909;Roy Stewart Stadium;Murray;KY;42071;16800
+3910;DKR-Texas Memorial Stadium;Austin;TX;78712;100119
+3911;Ryan Field;Evanston;IL;60208;47130
+3912;Rynearson Stadium;Ypsilanti;MI;48197;30200
+3913;Saluki Stadium;Carbondale;IL;62901;15000
+3914;Sam Boyd Stadium;Whitney;NV;89154;36800
+3915;Charles Lee Field at Samford Stadium;Montgomery;AL;;2500
+3917;Sanford Stadium;Athens;GA;30602;92746
+3918;S.B. Ballard Stadium;Norfolk;VA;23551;20118
+3919;Scheumann Stadium;Muncie;IN;47306;22500
+3920;Schmidt Stadium;Edwardsville;PA;36261;1800
+3921;Schoellkopf Field;Ithaca;NY;14850;21500
+3922;Kenneth R. Gill Stadium;Westminster;MD;;1434
+3923;Scott Stadium;Charlottesville;VA;22904;61500
+3925;Seibert Stadium;Homewood;AL;35229;6700
+3926;Setzler Field;Newberry;SC;29108;4000
+3927;Sherman Field;Houghton;MI;49931;4684
+3928;Shotwell Stadium;Abilene;TX;79602;15075
+3932;Qualcomm Stadium;San Diego;CA;92108;70561
+3933;Soldier Field;Chicago;IL;60605;61500
+3934;Southern Nazarene University Football Stadium;Bethany;OK;;2500
+3935;CEFCU Stadium;San Jose;CA;95112;30456
+3936;Spartan Stadium;East Lansing;MI;48824;75005
+3937;Sports Authority Field at Mile High;Denver;CO;80204;76125
+3938;Sports Complex (OH);Cincinnati;OH;45050;0
+3939;St. Vincent Health Field;Indianapolis;IN;46222;0
+3940;Stanford Stadium;Stanford;CA;94305;50424
+3942;Stewart Stadium;Ogden;UT;84408;17500
+3943;Stillman Stadium;Tuscaloosa;AL;35401;0
+3944;Strawberry Stadium;Hammond;LA;70401;7408
+3945;Strong Stadium;Beloit;WI;53500;3000
+3946;Sun Bowl;El Paso;TX;79968;51500
+3947;Mountain America Stadium;Tempe;AZ;85287;65870
+3948;Hard Rock Stadium;Miami Gardens;FL;33299;64767
+3950;Superior Dome;Marquette;MI;70118;8000
+3951;Swisher Field;Aberdeen;SD;57401;6000
+3952;Ted Wright Stadium;Savannah;GA;31404;7500
+3953;Huntington Bank Stadium;Minneapolis;MN;55488;50850
+3957;Tiger Stadium (AL);Livingston;AL;35470;7000
+3958;Tiger Stadium (LA);Baton Rouge;LA;70803;102321
+3960;Top Taggart Field;Big Rapids;MI;49307;6200
+3962;Tucker Stadium;Cookeville;TN;38501;16500
+3963;Harry Turpin Stadium;Natchitoches;LA;71457;15971
+3965;UB Stadium;Amherst;NY;14260;30270
+3967;UNI-Dome;Cedar Falls;IA;50614;16324
+3969;University Field (NY);Albany;NY;12206;10000
+3970;State Farm Stadium;Glendale;AZ;85305;65000
+3971;University Stadium (NM);Albuquerque;NM;87131;39224
+3973;FirstBank Stadium;Nashville;TN;37212;40351
+3974;Vaught-Hemingway Stadium;Oxford;MS;38677;64038
+3975;Veterans Memorial Stadium (AL);Troy;AL;36082;30000
+3976;Mississippi Veterans Memorial Stadium;Jackson;MS;39216;44215
+3978;Vigilante Field;Dillon;MT;;0
+3979;Wagner College Stadium;Staten Island;NY;10301;3300
+3980;Waldo Stadium;Kalamazoo;MI;49008;30200
+3982;Wallace Wade Stadium;Durham;NC;27708;40004
+3983;War Memorial Stadium (AR);Little Rock;AR;72205;54120
+3984;War Memorial Stadium;Laramie;WY;82071;29181
+3985;Warren McGuirk Alumni Stadium;Hadley;MA;"1003 ";17000
+3987;Washington-Grizzly Stadium;Missoula;MT;59812;25217
+3988;Welcome Stadium;Dayton;OH;45417;11000
+3990;William H. Greene Stadium;Washington;DC;20059;10000
+3991;"William Dick"""" Price Stadium""""";Norfolk;VA;23504;30000
+3992;Williams Stadium (VA);Lynchburg;VA;24502;25000
+3994;Williams-Brice Stadium;Columbia;SC;29208;80250
+3995;Dr. John W. Winkin Sports Complex;Bangor;ME;04401;3000
+3996;Yager Stadium;Oxford;OH;45056;24286
+3997;Yale Bowl;New Haven;CT;"6520 ";61446
+3998;Zable Stadium;Williamsburg;VA;23186;12400
+4013;Camping World Stadium;Orlando;FL;32805;65000
+4014;Moretz Stadium;Hickory;NC;27244;8500
+4015;Barron Stadium;Rome;GA;30161;6500
+4029;Hale Stadium;Nashville;TN;37209;10000
+4102;Yankee Stadium;New York;NY;10451;54251
+4103;Tiger Stadium (MO);Excelsior Springs;MO;64024;0
+4110;A.J. McClung Stadium;Columbus;GA;;0
+4113;Tropicana Field;Saint Petersburg;FL;33705;31042
+4133;Braly Municipal Stadium;Florence;AL;35630;14215
+4134;Salem Stadium;Salem;VA;26375;0
+4205;Petco Park;San Diego;CA;92093;0
+4221;Target Field;Minneapolis;MN;55488;0
+4223;Marlins Park;Miami;FL;33125;34000
+4245;Fenway Park;Boston;MA;"2297 ";38073
+4246;Center Parc Stadium;Atlanta;GA;30315;25000
+4250;Wrigley Field;Chicago;IL;60654;0
+4251;Chase Field;Phoenix;AZ;85004;0
+4258;Dignity Health Sports Park;Carson;CA;90746;48114
+4293;Guaranteed Rate Field;Chicago;IL;60616;40615
+4416;Spec Martin Municipal Stadium;DeLand;FL;32720;6000
+4417;Five Star Stadium at the Moye Complex;Macon;GA;31207;10200
+4418;Jerry Richardson Stadium;Charlotte;NC;28223;15300
+4419;Bob Ford Field;Albany;NY;12222;8500
+4420;Florida Tech Panther Stadium;Melbourne;FL;32910;0
+4421;Multi-Sport Performance Stadium;Philippi;WV;26416;2500
+4422;Valhalla Stadium;Mount Berry;GA;30149;2500
+4423;Young-Wise Memorial Stadium;Conway;AR;72112;1500
+4424;Husky Stadium;Houston;TX;77074;5000
+4425;Southwestern Field House;Georgetown;TX;78633;0
+4426;Matador Stadium;Seguin;TX;79765;0
+4427;John A. Farrell Stadium;West Chester;PA;19383;7500
+4428;Saxon Stadium;Erie;PA;16530;2300
+4429;Seth Grove Stadium;Shippensburg;PA;17257;7700
+4430;Mihalik-Thompson Stadium;Slippery Rock;PA;;10000
+4431;Chryst Field at Biemesderfer Stadium;Millersville;PA;17551;5300
+4432;Andre Reed Stadium;Kutztown;PA;17067;5600
+4433;George P. Miller Stadium;Indiana;PA;15102;6000
+4435;Robert B. Redman Stadium;Bloomsburg;PA;17815;5000
+4436;Adamson Stadium;Brownsville;PA;15417;6500
+4437;Memorial Stadium (Clarion, PA);Clarion;PA;16214;5000
+4438;O'Shields-Stevenson Stadium;Cheyney;PA;19319;5000
+4439;Eiler-Martin Stadium;East Stroudsburg;PA;18301;6000
+4440;Sox Harrison Stadium;Edinboro;PA;;6000
+4441;McConnell Family Stadium;Erie;PA;16530;2500
+4463;Crusader Stadium;Belton;TX;76513;7671
+4580;Bulldawg Stadium;Copperas Cove;TX;76522;0
+4582;Hornet Stadium;Montgomery;AL;36106;26500
+4583;Razorback Stadium (Texarkana);Texarkana;AR;71854;0
+4617;Bristol Motor Speedway;Bristol;TN;37620;162000
+4724;Audrey J. Walton Stadium at Vernon Kennedy Field;Warrensburg;MO;64093;12000
+4727;McLane Stadium;Waco;TX;76704;45140
+4728;TDECU Stadium;Houston;TX;77004;40000
+4729;Yulman Stadium;New Orleans;LA;70118;30000
+4737;Croke Park Stadium;Dublin;;;82300
+4738;Levi's Stadium;Santa Clara;CA;95054;68500
+4747;Abbott Memorial Alumni Stadium;Tuskegee;AL;36083;10000
+4749;McPherson Memorial Stadium;Xenia;OH;45385;7000
+4750;The Reservation;Gaffney;SC;29342;10000
+4751;Mewbourne Stadium;Tyler;TX;;0
+4752;Jahna Field;Winter Haven;FL;33880;0
+4753;Greene Stadium;Liberty;MO;64968;5000
+4757;Edwards-Maurer Field;Springfield;OH;45504;3000
+4762;Memorial Stadium (Commerce TX);Commerce;TX;75428;11582
+4763;Ranger Field;Alva;OK;73717;6000
+4765;Hillsboro Stadium;Portland;OR;97124;7600
+4779;Thomas A. Robinson National Stadium;Nassau;;;15000
+4829;John Clark Field;Plano;TX;;0
+4851;Bazemore-Hyder Stadium;Valdosta;GA;31604;10100
+4852;Neta and Eddie DeRose ThunderBowl;Pueblo;CO;81003;6500
+4853;Scott D. Miller Stadium;Dover;DE;47022;2500
+4854;Perkins Stadium;Whitewater;WI;53190;13500
+4855;Leslie C. Quick Jr. Stadium;Chester;PA;19013;4000
+4856;Mount Union Stadium;Alliance;OH;44601;5600
+4899;Fifth Third Stadium;Kennesaw;GA;48187;8318
+4900;Kermit Tipton Stadium;Johnson City;TN;37604;6600
+5015;Turner Stadium;Upland;IN;92602;4400
+5083;New Turner Stadium;Upland;IN;92602;4400
+5096;Toyota Stadium;Georgetown;KY;40324;5000
+5113;Ruggles Field at Carpenter-Haygood Stadium;Arkadelphia;AR;71998;9600
+5114;Shelton Stadium;Abilene;TX;79697;4000
+5115;McCully Stadium;Wheaton;IL;60187;4100
+5116;O'Shaughnessy Stadium;Saint Paul;MN;;5025
+5117;Clemens Stadium;Collegeville;MN;56321;7482
+5118;Redwood Bowl;Aracata;CA;;0
+5119;Maxwell Field;Mcminnville;OR;97128;4000
+5120;J.J. Keller Field at Titan Stadium;Oshkosh;WI;54903;9800
+5121;University of Charleston Stadium;Charleston;WV;25314;18500
+5122;Shuford Stadium;Salisbury;NC;28144;5000
+5123;Little Giant Stadium;Crawfordsville;IN;47933;3500
+5124;Homewood Field;Baltimore;MD;21221;8500
+5125;Stadium Red Field;Cortland;NY;;6500
+5127;Gene L. Shirk Stadium;Reading;PA;19501;5000
+5133;Ram Stadium (WV);Shepherdstown;WV;25443;5000
+5134;Bearcat Stadium;Maryville;MO;64468;6500
+5220;Garrison Stadium;Murfreesboro;TN;;5000
+5221;ANZ Stadium;Sydney;;"2127 ";83500
+5237;Dana J. Dykhouse Stadium;Brookings;SD;57006;19340
+5238;Panther Stadium;Prairie View;TX;28202;15000
+5239;U.S. Bank Stadium;Minneapolis;MN;;66468
+5263;Steele Stadium;Owensboro;KY;"42   ";3000
+5319;SunTrust Park;Atlanta;GA;30339;41084
+5348;Mercedes-Benz Stadium;Atlanta;GA;30313;75000
+5363;Allianz Stadium;Sydney;NSW;"2021 ";45500
+5388;Canvas Stadium;Fort Collins;CO;80521;36500
+5389;Kessler Stadium;West Long Branch;NJ;"7764 ";4200
+5400;William B. Greene Jr. Stadium;Johnson City;TN;37604;7694
+5403;Orlando City Stadium;Orlanda;FL;34133;0
+5440;Wildcat Stadium (TX);Abilene;TX;79601;12000
+5636;Wright Stadium;Oneonta;NY;13820;1200
+5637;Vendetti Field;Dudley;MA;01571;763
+5638;Dave Wolk Stadium;Castleton;VT;05735;5000
+5689;Seaverns Field At Harold Alfond Stadium;Waterville;ME;;2000
+5780;Altra Federal Credit Union Stadium;Winona;MN;55987;5000
+5781;Irwin Belk Stadium;Wingate;NC;28174;3500
+5782;Mountaineer Bowl;Gunnison;CO;81230;4000
+5783;McArthur Field;Monmouth;OR;97361;3000
+5784;Cebe Ross Field;Buckhannon;WV;26201;3000
+5785;Dickerson Stadium;Institute;WV;25112;5000
+5786;Sprankle-Sprandel Stadium;Albion;MI;49224;4000
+5787;Docking Stadium;Adrian;MI;49221;3000
+5788;Merrill Field at Yunevich Stadium;Alfred;NY;14802;1435
+5789;Frank B. Fuhrer Field;Meadville;PA;36069;3500
+5790;Bahlke Field;Alma;MI;48801;4000
+5791;Turf Field;Reading;PA;19501;4000
+5792;Pratt Field at Lehrman Stadium;Amherst;MA;03031;2500
+5793;Macholtz Stadium;Anderson;IN;46016;4300
+5794;Caparso Field;Paxton;MA;01612;1000
+5795;Edor Nelson Field;Minneapolis;MN;55488;1400
+5796;Charles D. Lindberg Stadium;Rock Island;IL;52801;1800
+5797;Vago Field;Aurora;IL;60505;600
+5798;Jerry E. Apple Stadium;Sherman;TX;75090;2500
+5799;Daly Field at Frank R. Campbell Stadium;Danville;VA;25130;1200
+5800;Jopson Athletic Complex;Bridgewater;VA;;3500
+5801;George Finnie Stadium;Berea;OH;44017;7800
+5802;Belhaven Bowl Stadium;Jackson;MS;39202;1200
+5803;Bison Stadium;Bethany;WV;;1000
+5804;Royal Stadium;Arden Hills;MN;55126;8000
+5805;Alumni Field (OH);Bluffton;OH;45817;2600
+5806;Whittier Field;Brunswick;ME;04011;9000
+5807;Brevard Memorial Stadium;Brevard;NC;;7000
+5808;Edward C. Swenson Athletic Complex;Bridgewater;MA;50837;1560
+5809;J. Leslie Rollins Stadium;Storm Lake;IA;50588;3000
+5810;Coyer Field;Buffalo;NY;14026;3000
+5811;William Rolland Stadium;Thousand Oaks;CA;94707;2000
+5812;Bernlohr Stadium;Bexley;OH;43209;3000
+5813;Klein Field at Manitou;Northfield;MN;55057;3500
+5814;Gesling Stadium;Pittsburgh;PA;15219;3500
+5815;Schneider Stadium;Waukesha;WI;53187;2000
+5816;Art Keller Field;Kenosha;WI;53140;2448
+5817;Ron and Joyce Schipper Stadium;Pella;IA;50219;1000
+5818;Farris Stadium;Danville;KY;;3000
+5819;Ernie Chapman Stadium;Orange;CA;92866;2000
+5820;Amos Alonzo Stagg Field;Chicago;IL;60022;3500
+5821;Fritz B. Burns Stadium;Claremont;CA;91711;3000
+5822;Cadet Memorial Field;New London;CT;06320;4500
+5823;Clark Field;Cedar Rapids;IA;;2200
+5824;Lions Stadium;Ewing;NJ;08628;6000
+5825;Jake Christiansen Stadium;Moorhead;MN;;7000
+5826;Concordia Stadium;River Forest;IL;60305;1500
+5827;Tomasini Stadium;Mequon;WI;54537;800
+5828;Van Metre Field at Ash Park;Mount Vernon;IA;;1100
+5829;Old National Bank Stadium;Saint Bonifacius;MN;;1400
+5830;Walter M. Katz Field;Milton;MA;12547;1600
+5831;Dale Lippert Field;Franklin;MA;03235;1500
+5832;Justin F. Coressel Stadium;Defiance;OH;43512;4000
+5833;Robert A. Lipinski Field at James Work Memorial Stadium;New Britain;PA;18901;2000
+5834;Deeds Field-Piper Stadium;Granville;OH;43023;3000
+5835;Biddle Field;Carlisle;PA;35956;2577
+5836;Chalmers Field;Dubuque;IA;50118;4000
+5838;Ornelas Stadium;Marshall;TX;75670;2046
+5839;Langhorst Field;Elmhurst;IL;60126;2500
+5840;Fred Selfe Stadium at Nicewonder Field;Meadowview;VA;VA 24;5500
+5841;Pete FioRito Stadium at McKinzie Field;Eureka;IL;61530;2500
+5842;Robert T. Shields Field;Madison;NJ;07940;1000
+5843;W.B. Adams Stadium;Ferrum;VA;24088;5500
+5844;McAfee Field;Hancock;MI;49930;1200
+5845;Elliot Field Athletic Complex;Fitchburg;MA;01420;1200
+5847;Sponaugle-Williamson Field;Lancaster;PA;17603;4000
+5848;Hotchkiss Field;Washington;DC;20549;1500
+5849;Reeves Field (PA);Beaver Falls;PA;15010;6000
+5850;Stoffer Family Stadium;Newberg;OR;;3300
+5851;Shirk Field at Musselman Stadium;Gettysburg;PA;17325;6000
+5852;Jamieson Stadium;Greensboro;NC;27401;10000
+5853;Francis Field (IL);Greenville;IL;62246;2000
+5854;Hoernemann Stadium;Tiffin;OH;44883;1300
+5855;Charles A. Henry Field;Hiram;OH;44234;2500
+5856;Boswell Field at David J. Urick Stadium;Geneva;NY;14456;3000
+5857;Gordon Wood Stadium;Brownwood;TX;76801;7500
+5858;England Stadium;Jacksonville;IL;;1468
+5859;Tucci Stadium;Bloomington;IL;;3500
+5860;Mapleleaf Athletic Complex;Mount Pleasant;IA;52641;5000
+5861;Rosenbloom Field;Grinnell;IA;50112;1500
+5862;Butterfield Stadium;Ithaca;NY;;5000
+5863;Don Shula Stadium at Wasmer Field;University Heights;OH;45220;5416
+5864;Robert E. Thorn Field;Grove City;PA;;3500
+5866;Rex Stadium;Alamosa;CO;81101;2800
+5867;Albany State University Coliseum;Albany;GA;31701;10000
+5868;Ronald J. Abdow Field;Springfield;MA;56087;4000
+5869;LeGrand Stadium at 1st Community Credit Union Field;San Angelo;TX;76903;5670
+5870;Thone Stadium at Buerkle Field;Russellville;AR;26680;6500
+5871;Convoy Leslie Cotton Boll Stadium;Monticello;AR;26302;3650
+5872;Kirkeby-Over Stadium;Sioux Falls;SD;57117;6500
+5873;Bulldogs Stadium;Bowie;MD;20720;2964
+5874;Chet Anderson Stadium;Bemidji;MN;56601;3500
+5875;Charlie W. Johnson Stadium;Columbia;SC;29201;10000
+5876;Bentley University Football Stadium;Waltham;MA;05491;4800
+5877;Lyle Hare Stadium;Spearfish;SD;57783;4200
+5878;Wantland Stadium;Edmond;OK;73083;10000
+5879;Tomlinson Stadium;Ellensburg;WA;98926;4000
+5880;Elliott Field at Don Beebe Stadium;Chadron;NE;69337;3500
+5881;CAU Panther Stadium;Atlanta;GA;30315;5000
+5882;Ralph Stocker Stadium;Grand Junction;CO;50107;8000
+5883;Marv Kay Stadium at Campbell Field;Golden;CO;62339;4000
+5884;Buffalo Stadium;Canyon;TX;79016;12000
+5885;First Security Stadium;Searcy;AR;72121;5854
+5886;West Family Stadium;Wheeling;WV;26003;4000
+5887;I.L. & Sue Morris Stadium;Glenville;WV;26351;2800
+5888;University Stadium (GA);Carrollton;GA;;10000
+5889;Carpenter-Haygood Stadium;Arkadelphia;AR;71998;9600
+5890;Lewis Field Stadium;Hays;KS;67601;6362
+5891;Wilkins Stadium;Magnolia;AR;71754;6000
+5892;Armfield Athletic Center;Greensboro;NC;27401;2200
+5893;Hollingsworth Field;Saint Peter;MN;56082;3000
+5894;Steuben Field;Clinton;NY;12923;2000
+5895;Klas Field;Saint Paul;MN;;2000
+5896;Lewis C. Everett Stadium;Farmville;VA;23901;1850
+5897;Francis Field (MO);Saint Louis;MO;63103;4000
+5898;John Coughlin Memorial Field;Worcester;MA;01613;2000
+5899;Alumni Stadium (Worcester, MA);Worcester;MA;01613;2000
+5900;Don and Nona Williams Stadium;Menomonie;WI;54751;4500
+5901;David Smith Stadium at Ramer Field;River Falls;WI;54022;2300
+5902;Knox Stadium;Huntingdon;PA;16652;3000
+5903;Community Stadium at Goerke Park;Stevens Point;WI;54881;4000
+5904;Angell Field;Kalamazoo;MI;49007;2458
+5905;Kean Alumni Stadium;Union;NJ;07083;5300
+5906;McBride Field;Gambier;OH;43022;1762
+5907;McCarthy Stadium (Wilkes Barre);Wilkes Barre Township;PA;18702;3000
+5908;Harley Knosher Bowl;Galesburg;IL;61401;6000
+5909;Ortmayer Stadium;La Verne;CA;91750;2500
+5910;Callaway Stadium;Lagrange;GA;;5000
+5911;Ralph E. Davis Pioneer Stadium;Platteville;WI;53818;10000
+5913;Warrior Field at Raabe Stadium;Wauwatosa;WI;;1700
+5914;Veterans Memorial Stadium (WI);La Crosse;WI;54602;10000
+5915;Farwell Field;Lake Forest;IL;60045;2000
+5916;Carson Park;Eau Claire;WI;54720;6500
+5917;Ratliff Stadium;Odessa;TX;79766;17931
+5918;Taylor Field;Plymouth;WI;53073;1000
+5919;Ron Roberts Field at the Banta Bowl;Appleton;WI;;3634
+5920;Griswold Stadium;Portland;OR;97201;3000
+5921;Rock Bowl;Dubuque;IA;50118;10000
+5922;Wildcat Field;Pineville;LA;71309;7000
+5923;Legacy Field in Carlson Stadium;Decorah;IA;;5000
+5925;David Person Field;Williamsport;PA;17701;3700
+5926;Henry G. Steinbrenner '27 Stadium;Cambridge;MA;21613;1000
+5927;Freesen Field;Jacksonville;IL;;1400
+5928;Macalester Stadium;Saint Paul;MN;;4000
+5929;Ritchie Field;Castine;ME;04421;1500
+5930;Carl W. Burt Memorial Stadium;North Manchester;IN;46962;4500
+5931;Don Drumm Stadium;Marietta;OH;45750;5000
+5932;Lloyd L. Thornton Stadium;Maryville;TN;37802;3000
+5933;Sea Foam Stadium;Saint Paul;MN;;3500
+5934;Farmers Insurance Athletic Complex;Caledonia;MI;63631;2000
+5935;Parker Field at McCool Stadium;Cleveland;MS;38732;8125
+5936;Koi Ishto Stadium;Ada;OK;74820;5000
+5938;Al Whitehead Field at Greyhound Stadium;Portales;NM;88130;4000
+5939;Cressy Field;Dartmouth;MA;02747;1850
+5940;Clean Harbors Stadium;Buzzards Bay;MA;02532;2300
+5941;Roebuck Stadium;Elizabeth City;NC;28051;3500
+5942;Francis G. Welch Stadium;Emporia;KS;66801;10000
+5943;Duvall-Rosier Field;Fairmont;WV;;5000
+5944;Ray Dennison Memorial Field;Durango;CO;81302;4000
+5945;Wildcat Stadium (GA);Fort Valley;GA;;10000
+5960;Lanny and Sharon Martin Stadium;Evanston;IL;;0
+5996;Wilford Moore Stadium;Abilene;TX;79697;3550
+5997;Brooks Stadium (NY);Kings Point;NY;11024;2000
+5998;Monarch Stadium;Fayetteville;NC;28304;800
+6006;Robert and Janet Vackar Stadium;Edinburg;TX;;0
+6027;Albert J. H. Sloan - Alumni Stadium;Fairfield;AL;35421;8500
+6030;Harms-Eischeid Stadium;Fayette;IA;52142;3500
+6031;Urbana University Stadium;Urbana;OH;43078;3000
+6032;Hovey Field;Richmond;VA;23298;10000
+6033;Carl Smith Stadium;Wise;VA;24293;3900
+6034;Yager Stadium at Moore Bowl;Topeka;KS;66603;7200
+6035;Memorial Stadium (Wayne, NE);Wayne;NE;68787;2500
+6036;Blue Wahoos Stadium;Pensacola;FL;32502;5100
+6037;Woodforest Bank Stadium;Shenandoah;TX;;0
+6040;Key Stadium;Indianapolis;IN;46222;5500
+6041;Irwin Belk Complex;Charlotte;NC;28206;4500
+6042;Alumni Stadium (KY);Frankfort;KY;40601;6000
+6043;Bethpage Federal Credit Union Stadium;Brookville;NY;11545;6000
+6044;Lane Field;Jackson;TN;38301;2500
+6045;Dwight T. Reed Stadium;Jefferson City;MO;65101;5500
+6046;Meares Stadium;Mars Hill;NC;;5000
+6047;Leemon Field;Lebanon;IL;62254;2000
+6048;Duane Stadium;North Andover;MA;01845;3500
+6049;Memorial Stadium (Wichita Falls, TX);Wichita Falls;TX;76307;14500
+6050;Ed Widseth Field;Crookston;MN;56716;2000
+6051;James S. Malosky Stadium;Duluth;MN;55811;4500
+6052;Herb Parker Stadium;Minot;ND;58702;4250
+6053;Robinson-Hale Stadium;Clinton;MS;;8500
+6054;Fred G. Hughes Stadium;Joplin;MO;64801;7000
+6055;Craig Field at Spratt Memorial Stadium;Saint Joseph;MO;87554;7200
+6056;B.T. Harvey Stadium;Atlanta;GA;30315;9000
+6057;Ron & Carol Cope Stadium at Foster Field;Kearney;NE;68847;5250
+6058;Ralph F. DellaCamera Stadium;West Haven;CT;06516;5000
+6059;Sanchez Family Stadium;Las Vegas;NM;87701;5000
+6060;Grace P. Johnson Stadium;Pembroke;NC;28372;4000
+6061;Younts Stadium;Tigerville;SC;29688;4500
+6062;Gable Field at Doc Wadley Stadium;Tahlequah;OK;74464;8300
+6063;Mueller Field;South Euclid;OH;44121;2000
+6064;Crain Family Stadium;Shawnee;OK;74801;4000
+6065;Cliff Harris Stadium;Arkadelphia;AR;71998;3060
+6066;Pace Stadium;Pleasantville;NY;10570;1500
+6067;Carnie Smith Stadium;Pittsburg;KS;66762;8343
+6068;George Williams Athletic Complex;Raleigh;NC;27601;2500
+6069;Husky Stadium;Saint Cloud;MN;56304;4198
+6070;Bob Young Field;Sioux Falls;SD;57117;5000
+6071;Jess Dow Field;New Haven;CT;06473;6000
+6072;Schwan Regional Event Center;Marshall;MN;56258;2500
+6073;Milam Stadium;Weatherford;OK;73096;8600
+6074;Grappone Stadium;Manchester;NH;03108;4500
+6075;W.B. Mason Stadium;North Easton;MA;02356;2400
+6076;Javelina Stadium;Kingsville;TX;78363;15000
+6077;Stokes Stadium;Kirksville;MO;;4000
+6078;Pioneer Field (TN);Greeneville;TN;;3500
+6079;Alumni Stadium (VT);Middlebury;VT;05753;3500
+6080;Frank M. Lindsay Field;Decatur;IL;62521;4000
+6081;Harper Davis Field;Jackson;MS;39202;3000
+6082;Big Cat Stadium;Morris;MN;56267;1400
+6083;Mangelsdorf Field;Dallas;PA;18612;1500
+6084;April Zorn Memorial Stadium;Monmouth;IL;61462;2600
+6085;Sprague Field;Montclair;NJ;;6000
+6086;Rocco Calvo Field;Bethlehem;PA;15757;2000
+6087;Drake Field (NY);Morrisville;NY;13048;1500
+6088;Schueler Field;Cincinnati;OH;45050;2400
+6089;Scotty Wood Stadium;Allentown;PA;;3000
+6090;Sherman Field at McConagha Stadium;New Concord;OH;;2500
+6091;Abel Stadium;Lincoln;NE;68508;2500
+6092;Bishop Stadium;Rocky Mount;NC;27804;5000
+6093;Holmgren Athletic Complex;Chicago;IL;60022;3000
+6094;Reynolds Field;Roseville;MN;;1800
+6095;Sabine Field at Haynes Family Stadium;Northfield;VT;05663;3000
+6096;Austin E. Knowlton Athletics Complex;Oberlin;OH;44074;3000
+6097;Patterson Field at Jack Kemp Stadium;Los Angeles;CA;90095;4000
+6098;Dial-Roberson Stadium;Ada;OH;45810;3500
+6099;Selby Stadium;Delaware;OH;43015;9100
+6100;Cutler Field;Olivet;MI;"4976 ";2200
+6101;Memorial Stadium (Westerville, OH);Westerville;OH;43081;2400
+6102;Sparks Stadium;Puyallup;WA;98371;4500
+6103;Merritt Field;Claremont;CA;91711;4000
+6104;Baker Stadium;Tacoma;WA;98421;3500
+6105;Day Field;Ashland;VA;23005;5000
+6106;Ted Runner Stadium;Redlands;CA;;6750
+6107;ECAV Stadium;Troy;NY;10014;5200
+6108;Crain Field;Memphis;TN;38112;4000
+6109;Ingalls Field;Ripon;WI;54971;3500
+6110;Sam Greeley Field;Rockford;IL;61104;1000
+6111;Cook Stadium;Terre Haute;IN;47809;2500
+6112;Richard Wackar Stadium;Glassboro;NJ;;5000
+6113;Leckonby Stadium;Canton;NY;;1500
+6114;Sea Gull Stadium;Salisbury;MD;21803;5000
+6115;Toppa Field;Newport;RI;;2500
+6116;Shentel Stadium;Winchester;VA;22602;3000
+6117;Knight Stadium;Buena Vista;VA;24416;1000
+6118;Birkelbach Field;Georgetown;TX;78633;12442
+6119;Stagg Field;Springfield;MA;56087;3867
+6120;Growney Stadium;Rochester;NY;14617;2500
+6121;Donald J. Schneider Stadium;De Pere;WI;;2454
+6122;Public Schools Stadium;Duluth;MN;55811;4500
+6123;Jackson Field;Alpine;TX;79830;4000
+6124;Amos Alonzo Stagg Field (PA);Selinsgrove;PA;;3500
+6125;Bulldog Stadium (TX);Seguin;TX;79765;1500
+6126;Bob Boozer Field;Brockport;NY;14420;10000
+6127;John P. Papp Stadium;Wooster;OH;44691;4500
+6128;Alumni Stadium (PA);Greenville;PA;36037;1400
+6129;BB&T Field at Griffin Plaza;Crestview Hills;KY;;2500
+6130;Fred Zollner Athletic Stadium;Angola;IN;;5000
+6131;Jessee/Miller Field;Hartford;CT;06103;5500
+6132;Trinity University Stadium;San Antonio;TX;78205;3500
+6133;Ellis Oval at Zimman Field;Medford;MA;02155;1000
+6134;Frank Bailey Field;Schenectady;NY;12150;1600
+6135;Blue Storm Stadium;Portland;ME;04102;1600
+6136;Patterson Field;Collegeville;PA;19426;2500
+6137;Walston-Hoover Stadium;Waverly;IA;50677;4000
+6138;Wilson Field;Lexington;VA;22936;4000
+6139;Cameron Stadium;Washington;PA;15301;3500
+6140;John F. Wiley Stadium;Waynesburg;PA;;4000
+6141;Corwin Stadium;Middletown;CT;;3000
+6142;Westside Athletic Complex;Danbury;CT;06811;2500
+6143;Golden Bear Stadium;Springfield;MA;56087;1500
+6144;Alumni Field (Westfield, MA);Westfield;MA;04787;4000
+6145;Blue Jay Stadium;Fulton;MO;65251;2000
+6146;Memorial Field (PA);New Wilmington;PA;16172;4500
+6147;Memorial Stadium (Whittier, CA);Whittier;CA;;7000
+6148;The Pine Bowl;Spokane;WA;99201;2200
+6149;McCulloch Stadium;Salem;OR;97310;7000
+6150;Wightman Stadium;Wayne;NJ;07470;1909
+6151;Farley-Lamb Field;Williamstown;MA;01267;1400
+6152;Wiliams Stadium (OH);Wilmington;OH;;3500
+6153;Hanson Stadium;Forest Grove;OR;;1100
+6177;Alexander Durley Sports Complex;Houston;TX;77002;5500
+6202;Cardinal Stadium (DC);Washington;DC;20549;3500
+6208;Sirrine Stadium;Greenville;SC;29601;15000
+6209;Henry Biesiot Activities Center;Dickinson;ND;58602;0
+6210;Bruce R. Deaton Memorial Field;Chicago;IL;60022;0
+6211;Sodexo Field;Rindge;NH;03461;2000
+6212;Bishop Schmitt Field;Wheeling;WV;26003;2200
+6217;W.C. Hawkins Stadium;Columbia;SC;29201;3000
+6218;Garrett-Harrison Stadium;Phenix City;AL;;10000
+6219;Fred J. Brown Athletic Complex;Defiance;OH;43512;4500
+6220;Trojan Stadium;Madison;SD;57042;5000
+6221;Mitchell Stadium;Bluefield;WV;24701;10000
+6222;Lumpkins Stadium;Waxahachie;TX;75165;9500
+6223;Lawrence Tech Athletic Field;Southfield;MI;;2300
+6231;Lucy Laney Stadium;Augusta;GA;31522;9000
+6241;Spirit Field;Surprise;AZ;85374;1200
+6269;Globe Life Field;Arlington;TX;76011;40000
+6274;Audi Field;Washington;DC;20549;20000
+6283;A.J. Simeon Stadium;High Point;NC;28806;15000
+6284;Village of Lisle-Benedictine University Sports Complex;Lisle;IL;60532;3071
+6308;McKinney ISD Stadium;Mckinney;TX;;12000
+6501;Allegiant Stadium;Las Vegas;NV;89154;65000
+6526;Hancock Whitney Stadium;Mobile;AL;85329;25450
+6553;Helen and Leonard Moretz Stadium;Hickory;NC;28602;8500
+6577;SHI Stadium;Piscataway;NJ;08854;52454
+7003;Houck Field;Cape Girardeau;MO;63703;10000
+7065;SoFi Stadium;Inglewood;CA;90306;71500
+7075;Electric Supply Company Field;Wilson;NC;27893;3500
+7076;J.W. Babb Stadium;Greenwood;SC;29153;4000
+7077;Shadek Stadium;Lancaster;PA;17603;2500
+7079;Laird Stadium;Northfield;MN;55057;7500
+7080;Rocky Mount Athletic Complex;Rocky Mount;NC;27804;5000
+7082;Athletic Field Complex;La Plume;PA;18440;1250
+7179;Toyota Field;Madison;AL;;7000
+7185;Memorial Stadium (El Dorado, AR);El Dorado;AR;;7030
+7220;Clarence T.C. Ching Athletics Complex;Honolulu;HI;96822;9000
+7221;Protective Stadium;Birmingham;AL;35203;0
+7225;Polar Park;Worcester;MA;01613;9508
+7232;Children's Health Stadium;Prosper;TX;75078;12000
+7311;Snapdragon Stadium;San Diego;CA;92093;35000
+7365;Blaine High School;Blaine;WA;;2000
+7422;Municipal Stadium;Waterbury;CT;06708;75
+7496;ACU Football Field;Glendale;AZ;;0
+7504;Liberty North High School;Liberty;MO;;0
+7505;Keiser Multi-Purpose Field;West Palm Beach;FL;;0
+7512;St. Francis High School;Hamburg;NY;;0
+7513;O'Hara Field;Saint Davids;PA;;0
+7521;Dacotah Bank Stadium;Aberdeen;SD;;0
+7522;Glynn County Stadium;Brunswick;GA;;0
+7555;Wildcat Football Stadium;Marion;IN;;4000
+10460;Betty T. Ferguson Recreational Complex;Miami Gardens;FL;;0
+10461;Spero Financial Field;Anderson;SC;;0
+10463;Grand Rapids Christian High School;Grand Rapids;MI;;0
+10465;Mayo Field;Shreveport;LA;;0
+10803;Pen-Air Field;Pensacola;FL;;0
+11539;Charlotte & Gordon Hansen Stadium;Jamestown;ND;;0
+11589;Hinchliffe Stadium;Paterson;NJ;;0
+11591;Lokken Stadium;Valley City;ND;;0

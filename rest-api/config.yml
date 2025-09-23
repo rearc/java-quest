@@ -1,0 +1,17 @@
+database:
+  driverClass: org.postgresql.Driver
+  url: jdbc:postgresql://college-scores-db:5432/
+  user: postgres
+  password: postgres
+  # Hibernate properties
+  properties:
+    charSet: UTF-8
+    hibernate.dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  applicationConnectors:
+    - type: http
+      port: 9090
+  adminConnectors:
+    - type: http
+      port: 9091

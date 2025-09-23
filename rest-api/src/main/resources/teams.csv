@@ -1,0 +1,1880 @@
+id;school;conference;division;venue_id
+2;Auburn;SEC;;3785
+3;Birmingham-Southern;Southern Athletic;;3871
+5;UAB;American Athletic;;7221
+6;South Alabama;Sun Belt;West;6526
+7;Amherst;NESCAC;;5792
+8;Arkansas;SEC;;3887
+9;Arizona State;Big 12;;3947
+11;Colorado Mesa;Rocky Mountain;;5882
+12;Arizona;Big 12;;3619
+13;Cal Poly;Big Sky;;1027
+15;Anna Maria College;MSCAC;;5794
+16;Sacramento State;Big Sky;;3757
+17;Claremont-Mudd-Scripps College;So. Cal.;;5821
+18;Bridgewater State;MSCAC;;5808
+21;San Diego State;Mountain West;;7311
+23;San José State;Mountain West;;3935
+24;Stanford;ACC;;3940
+25;California;ACC;;3831
+26;UCLA;Big Ten;;1056
+29;Redlands;So. Cal.;;6106
+30;USC;Big Ten;;477
+32;Carroll University (WI);CCIW;;5815
+33;Colby College;NESCAC;;5689
+36;Colorado State;Mountain West;;5388
+38;Colorado;Big 12;;3726
+40;Curry College;Commonwealth Coast;;5830
+41;UConn;FBS Independents;;3892
+43;Yale;Ivy;;3997
+46;Georgetown;Patriot;;3847
+47;Howard;MEAC;;3990
+48;Delaware;Conference USA;;3695
+49;Dubuque;American Rivers;;5836
+50;Florida A&M;SWAC;East;3650
+52;Florida State;ACC;;3697
+53;Florida Tech;;;0
+55;Jacksonville State;Conference USA;;3662
+56;Stetson;Pioneer;;4416
+57;Florida;SEC;;3634
+58;South Florida;American Athletic;;3886
+59;Georgia Tech;ACC;;721
+60;Morehouse College;SIAC;;6056
+61;Georgia;SEC;;3917
+62;Hawai'i;Mountain West;;7220
+63;Buena Vista;American Rivers;;5809
+65;Grinnell;Midwest;;5861
+66;Iowa State;Big 12;;3772
+67;Luther;American Rivers;;5923
+68;Boise State;Mountain West;;3653
+70;Idaho;Big Sky;;3791
+72;Elmhurst;CCIW;;5839
+74;Millikin;CCIW;;6080
+75;North Park;CCIW;;6093
+77;Northwestern;Big Ten;;5960
+79;Southern Illinois;MVFC;;3913
+80;Chicago;Midwest;;5820
+81;Springfield;NEWMAC;;6119
+83;Depauw;North Coast;;3640
+84;Indiana;Big Ten;;3830
+86;Rose-Hulman;Heartland;;6111
+87;Notre Dame;FBS Independents;;3855
+89;Wabash College;North Coast;;5123
+90;Pittsburg St;Mid America;;6067
+93;Murray State;MVFC;;3909
+95;Pikeville;;;0
+96;Kentucky;SEC;;3683
+97;Louisville;ACC;;3873
+98;Western Kentucky;Conference USA;;3796
+99;LSU;SEC;;3958
+101;Eureka College;NACC;;5841
+103;Boston College;ACC;;3615
+107;Holy Cross;Patriot;;3722
+108;Harvard;Ivy;;3750
+109;MIT;NEWMAC;;5926
+110;Mass Maritime;MSCAC;;5940
+111;Northeastern;;;0
+112;Tufts;NESCAC;;6133
+113;Massachusetts;Mid-American;;3985
+114;Fitchburg State;MSCAC;;5845
+118;Johns Hopkins University;Centennial;;5124
+119;Towson;CAA;;3781
+120;Maryland;Big Ten;;3665
+121;Bates;NESCAC;;3733
+124;Augsburg;Minnesota;;5795
+125;Grand Valley State University;GLIAC;;3811
+126;Kalamazoo;Michigan;;5904
+127;Michigan State;Big Ten;;3936
+128;Northern Michigan;GLIAC;;3950
+129;Saginaw Valley State;GLIAC;;3885
+130;Michigan;Big Ten;;3558
+131;Wayne State (MI);GLIAC;;3600
+132;Bemidji State;Northern Sun;;5874
+133;St. Olaf;Minnesota;;5813
+134;Minnesota Duluth;Northern Sun;;6051
+135;Minnesota;Big Ten;;3953
+137;Missouri Western;Mid America;;6055
+138;Northwest Missouri St;Mid America;;5134
+142;Missouri;SEC;;3838
+143;Washington University (St. Louis);CCIW;;5897
+145;Ole Miss;SEC;;3974
+146;Grove City College;Presidents';;5864
+147;Montana State;Big Sky;;3643
+148;Montana Tech;;;0
+149;Montana;Big Sky;;3987
+150;Duke;ACC;;3982
+151;East Carolina;American Athletic;;3699
+152;NC State;ACC;;3670
+153;North Carolina;ACC;;3787
+154;Wake Forest;ACC;;3630
+155;North Dakota;MVFC;;3605
+158;Nebraska;Big Ten;;3834
+159;Dartmouth;Ivy;;3826
+160;New Hampshire;CAA;;3688
+162;Hamline University;Minnesota;;5895
+163;Princeton;Ivy;;3881
+164;Rutgers;Big Ten;;6577
+166;New Mexico State;Conference USA;;3601
+167;New Mexico;Mountain West;;3971
+171;Columbia;Ivy;;3802
+172;Cornell;Ivy;;3921
+173;Hartwick;Empire 8;;5636
+174;Hobart College;Liberty League;;5856
+175;Ithaca College;Liberty League;;5862
+183;Syracuse;ACC;;1964
+184;University of Rochester (NY);Liberty League;;3717
+188;Baldwin Wallace;Ohio;;5801
+189;Bowling Green;Mid-American;;3700
+190;Defiance College;;;5832
+191;Heidelberg;Ohio;;5854
+193;Miami (OH);Mid-American;;3996
+194;Ohio State;Big Ten;;3861
+195;Ohio;Mid-American;;3876
+196;Northeastern State;Independent DII;;6062
+197;Oklahoma State;Big 12;;3646
+199;Southeastern Oklahoma State;Great American;;3875
+200;Southern Nazarene;Great American;;3934
+201;Oklahoma;SEC;;3835
+202;Tulsa;American Athletic;;3674
+203;Linfield College;Northwest;;5119
+204;Oregon State;Pac-12;;3893
+205;Pacific (OR);Northwest;;6153
+209;Lock Haven University;Pennsylvania State Athletic;Eastern;3760
+210;Millersville;Pennsylvania State Athletic;Eastern;4431
+213;Penn State;Big Ten;;3632
+215;Slippery Rock;Pennsylvania State Athletic;Western;4430
+216;Susquehanna;Landmark Conference;;6124
+218;Temple;American Athletic;;3806
+219;Pennsylvania;Ivy;;3730
+221;Pittsburgh;ACC;;3752
+222;Villanova;CAA;;717
+223;West Chester;Pennsylvania State Athletic;Eastern;4427
+225;Brown;Ivy;;3656
+227;Rhode Island;CAA;;3824
+228;Clemson;ACC;;3836
+231;Furman;Southern;;3868
+233;South Dakota;MVFC;;1905
+235;Memphis;American Athletic;;3805
+236;Chattanooga;Southern;;3720
+237;Union (NY);Liberty League;;6134
+238;Vanderbilt;SEC;;3973
+239;Baylor;Big 12;;4727
+241;McMurry;Southern Collegiate Athletic;;5996
+242;Rice;American Athletic;;3895
+245;Texas A&M;SEC;;3795
+246;Juniata College;Landmark Conference;;5902
+247;Kings College (PA);Mid Atlantic;;5907
+248;Houston;Big 12;;4728
+249;North Texas;American Athletic;;3825
+251;Texas;SEC;;3910
+252;BYU;Big 12;;3801
+253;Southern Utah;UAC;;3706
+254;Utah;Big 12;;587
+255;Knox College;Midwest;;5908
+256;James Madison;Sun Belt;East;3651
+257;Richmond;Patriot;;2068
+258;Virginia;ACC;;3923
+259;Virginia Tech;ACC;;3799
+262;Lake Forest College;Midwest;;5915
+263;Loras College;American Rivers;;5921
+264;Washington;Big Ten;;3765
+265;Washington State;Pac-12;;3820
+266;Beloit;Midwest;;3945
+267;LAKELAND;;;0
+268;Lawrence University;Midwest;;5919
+271;Wisconsin-Oshkosh;Wisconsin;;5120
+272;Wisconsin-Platteville;Wisconsin;;5911
+273;MacMurray College;;;0
+274;Maine Maritime;Commonwealth Coast;;5929
+275;Wisconsin;Big Ten;;347
+276;Marshall;Sun Belt;East;3775
+277;West Virginia;Big 12;;3842
+278;Fresno State;Mountain West;;3660
+282;Indiana State;MVFC;;3829
+284;Stonehill;NEC;;6075
+286;North Carolina Wesleyan;USA South;;6092
+290;Georgia Southern;Sun Belt;East;3608
+291;Methodist;USA South;;5998
+292;UT Rio Grande Valley;Southland;;6006
+293;Castleton;New Jersey;;5638
+294;Jacksonville;;;0
+295;Old Dominion;Sun Belt;East;3918
+297;Hampden-Sydney;Old Dominion;;5896
+301;San Diego;Pioneer;;716
+302;UC Davis;Big Sky;;3602
+304;Idaho State;Big Sky;;1930
+306;Illinois Wesleyan;CCIW;;5859
+308;Ashland;Great Midwest Athletic;;3770
+309;Louisiana;Sun Belt;West;3666
+311;Maine;CAA;;3607
+314;Iona;;;0
+316;Dickinson State University;;;0
+317;Marietta;Ohio;;5931
+319;Oklahoma Baptist;Great American;;6064
+322;Lafayette;Patriot;;3721
+323;Moravian;Landmark Conference;;6086
+324;Coastal Carolina;Sun Belt;East;3654
+326;Texas State;Sun Belt;West;3644
+328;Utah State;Mountain West;;3905
+330;Virginia St;CIAA;Northern;3904
+331;Eastern Washington;Big Sky;;3906
+332;Muskingum University;Ohio;;6090
+333;Alabama;SEC;;3657
+336;Wesleyan University (CT);NESCAC;;6141
+338;Kennesaw State;Conference USA;;4899
+340;Bowdoin;NESCAC;;5806
+341;Frostburg State;Mountain East;;3642
+344;Mississippi State;SEC;;3693
+348;Hamilton;NESCAC;;5894
+349;Army;American Athletic;;3841
+351;Wingate;South Atlantic;;5781
+352;Kenyon;North Coast;;5906
+354;Olivet College;Michigan;;6100
+356;Illinois;Big Ten;;3832
+359;Otterbein;Ohio;;6101
+363;Principia College;;;0
+365;Alfred University;Empire 8;;5788
+366;Ferrum;Carolinas;;5843
+367;Gannon;Pennsylvania State Athletic;Western;4441
+374;St John Fisher University;Empire 8;;6120
+375;St. Scholastica;Minnesota;;6122
+379;UMass Dartmouth;MSCAC;;5939
+386;Trinity University TX;Southern Athletic;;6132
+388;Lebanon Valley;Mid Atlantic;;3621
+389;Upper Iowa University;Great Lakes;;6030
+390;Utica;Empire 8;;3675
+391;Oberlin;North Coast;;6096
+395;St. Augustine's;CIAA;Southern;6068
+396;Wheaton;CCIW;;5115
+398;Wilkes;Landmark Conference;;3920
+399;UAlbany;CAA;;4419
+402;Worcester St;MSCAC;;5898
+409;Concordia-Wisconsin;NACC;;5827
+411;Chapman;So. Cal.;;5819
+415;NEWBERG;Northwest;;5850
+417;Gallaudet;Old Dominion;;5848
+418;Hendrix College;Southern Athletic;;4423
+421;Maranatha Baptist College;;;0
+424;Capital;Ohio;;5812
+425;Northern State;Northern Sun;;3951
+426;University of Mount Union;Ohio;;4856
+427;Ohio Northern;Ohio;;6098
+433;Westminster College (MO);Upper Midwest;;6145
+437;Lake Erie;Great Midwest Athletic;;3769
+446;Martin Luther;Upper Midwest;;3843
+452;Endicott College;Commonwealth Coast;;3709
+455;West Virginia Wesleyan;Mountain East;;5784
+471;Stevenson;Mid Atlantic;;3851
+479;Becker College;;;0
+481;Mount Ida College;ECFC;;0
+487;Bacone College;;;0
+488;Baker University;;;0
+490;Benedict College;SIAC;;5875
+492;Bethany (KS);;;0
+495;BLUEFIELD;;;0
+507;Concordia University Nebraska;;;0
+509;Crown College;Upper Midwest;;5829
+510;Culver-Stockton College;;;0
+511;Cumberland (KY);;;0
+512;Dakota State University;;;0
+513;Dakota Wesleyan;;;0
+527;Friends University;;;0
+530;Graceland University;;;0
+535;Haskell Indian Nations Univ;;;0
+547;Kansas Wesleyan;;;0
+548;Lagrange College;USA South;;5910
+556;Malone;;;0
+559;University of Mary;Northern Sun;;3638
+561;Mayville State;;;0
+565;Midland Lutheran College;;;0
+568;Minot State;Northern Sun;;6052
+583;Northwestern (MN);Upper Midwest;;6094
+587;Notre Dame College;Mountain East;;6063
+597;Presentation;;;0
+599;Robert Morris University-Illinois;;;0
+611;Seton Hill;Pennsylvania State Athletic;Western;3859
+613;South Dakota Mines;Rocky Mountain;;3860
+616;Southwestern College;;;0
+618;Sterling College;;;0
+620;Taylor;;;0
+625;Tiffin University;Great Midwest Athletic;;0
+628;Valley City State;;;0
+630;Wayland Baptist;;;0
+2000;Abilene Christian;UAC;;5440
+2001;Adams State;Rocky Mountain;;5866
+2003;Adrian;Michigan;;5787
+2005;Air Force;Mountain West;;3713
+2006;Akron;Mid-American;;3768
+2010;Alabama A&M;SWAC;East;3809
+2011;Alabama State;SWAC;East;4582
+2013;Albany State GA;SIAC;;5867
+2015;Albright;Mid Atlantic;;5127
+2016;Alcorn State;SWAC;West;3771
+2017;Alderson-Broaddus;Mountain East;;4421
+2018;Allegheny;Presidents';;5789
+2019;Allen;SIAC;;6217
+2022;American International;Northeast 10;;5868
+2023;Anderson (IN);Heartland;;5793
+2025;Angelo State;Lone Star;;5869
+2026;App State;Sun Belt;East;3792
+2028;Arkansas-Monticello;Great American;;5871
+2029;Arkansas-Pine Bluff;SWAC;West;3740
+2032;Arkansas State;Sun Belt;West;3625
+2033;Arkansas Tech;Great American;;5870
+2038;Assumption;Northeast 10;;3848
+2042;Augustana (IL);CCIW;;5796
+2043;Augustana University (SD);Northern Sun;;5872
+2044;Aurora;NACC;;5797
+2045;Austin;Southern Collegiate Athletic;;5798
+2046;Austin Peay;UAC;;3742
+2047;Averett;Old Dominion;;5799
+2048;Avila University;;;0
+2049;Azusa Pacific;Great Northwest;;0
+2050;Ball State;Mid-American;;3919
+2056;Belhaven;USA South;;5802
+2059;Benedict;;;0
+2060;Bentley;Northeast 10;;5876
+2062;Bethany (WV);Presidents';;5803
+2064;Bethel University Tennessee;;;0
+2065;Bethune-Cookman;SWAC;East;3850
+2069;Black Hills State;Rocky Mountain;;5877
+2070;Blackburn;;;0
+2071;Bloomsburg;Pennsylvania State Athletic;Eastern;4435
+2074;Bluffton;Heartland;;5805
+2075;Bowie State;CIAA;Northern;5873
+2079;Bridgewater (VA);Old Dominion;;5800
+2080;British Columbia;;;0
+2083;Bucknell;Patriot;;3676
+2084;Buffalo;Mid-American;;3965
+2085;Buffalo State;Liberty League;;5810
+2086;Butler;Pioneer;;3664
+2089;LIU Post;;;0
+2094;California Lutheran University;So. Cal.;;5811
+2097;Campbell;CAA;;3629
+2098;Campbellsville University;;;0
+2101;Carleton;Minnesota;;7079
+2102;Carnegie Mellon;Presidents';;5814
+2105;Carson-Newman College;South Atlantic;;3663
+2106;Carthage;CCIW;;5816
+2107;Catawba;South Atlantic;;5122
+2108;Catholic;Landmark Conference;;6202
+2110;Central Arkansas;UAC;;3711
+2115;Central Connecticut;NEC;;3624
+2116;UCF;Big 12;;3652
+2117;Central Michigan;Mid-American;;3786
+2118;Central Missouri;Mid America;;4724
+2119;Central State (OH);SIAC;;4749
+2120;Central Washington;Lone Star;;5879
+2121;Centre College Kentucky;Southern Athletic;;5818
+2122;Central Oklahoma;Mid America;;5878
+2123;Chadron St;Rocky Mountain;;5880
+2127;Charleston Southern;Big South-OVC;;3658
+2128;University Of Charleston (WV);Mountain East;;5121
+2129;Cheyney;Pennsylvania State Athletic;;0
+2132;Cincinnati;Big 12;;3854
+2134;Clarion;Pennsylvania State Athletic;Western;4437
+2141;Coe College;American Rivers;;5823
+2142;Colgate;Patriot;;3617
+2144;Colorado College;;;0
+2146;Colorado School Of Mines;Rocky Mountain;;5883
+2148;Concord University;Mountain East;;3667
+2151;Concordia University Chicago;NACC;;5826
+2152;Concordia Moorhead;Minnesota;;5825
+2155;Cornell College (IA);Midwest;;5828
+2161;Cumberland (TN);;;0
+2166;Davidson;Pioneer;;3897
+2168;Dayton;Pioneer;;3988
+2169;Delaware State;MEAC;;3613
+2170;Delta State;Gulf South;;5935
+2171;Denison University;North Coast;;5834
+2175;Dickinson (PA);Centennial;;5835
+2181;Drake;Pioneer;;3701
+2184;Duquesne;NEC;;3623
+2188;East Stroudsburg University;Pennsylvania State Athletic;Eastern;4439
+2189;Earlham;;;0
+2191;East Central (OK);Great American;;5936
+2193;East Tennessee State;Southern;;5400
+2194;East Texas Baptist University;American Southwest;;5838
+2197;Eastern Illinois;Big South-OVC;;3858
+2198;Eastern Kentucky;UAC;;3908
+2199;Eastern Michigan;Mid-American;;3912
+2201;Eastern New Mexico;Lone Star;;5938
+2202;Eastern Oregon;;;0
+2205;Edinboro University;Pennsylvania State Athletic;Western;4440
+2206;Edward Waters;SIAC;;3705
+2207;Elizabeth City State;CIAA;Northern;5941
+2210;Elon;CAA;;3894
+2213;Emory & Henry College;South Atlantic;;5840
+2214;Emporia State University;Mid America;;5942
+2219;Faulkner University;;;0
+2220;Fayetteville State;CIAA;Southern;3813
+2221;FDU-Florham;Mid Atlantic;;5842
+2222;Ferris State;GLIAC;;3960
+2224;Findlay;Great Midwest Athletic;;3698
+2226;Florida Atlantic;American Athletic;;3715
+2229;Florida International;Conference USA;;2031
+2230;Fordham;Patriot;;150
+2231;Fort Hays State;Mid America;;5890
+2232;Fort Valley State;SIAC;;5945
+2233;Franklin;Heartland;;3716
+2234;Franklin & Marshall;Centennial;;7077
+2237;Fort Lewis;Rocky Mountain;;5944
+2241;Gardner-Webb;Big South-OVC;;3710
+2242;Geneva;Presidents';;5849
+2244;George Mason University;;;0
+2245;Georgetown College Kentucky;;;0
+2247;Georgia State;Sun Belt;East;4246
+2248;Gettysburg;Centennial;;5851
+2249;Glenville State;Mountain East;;5887
+2254;Des Moines;;;0
+2256;Greensboro College;USA South;;5852
+2257;Greenville;Upper Midwest;;5853
+2258;Guilford College;Old Dominion;;5892
+2261;Hampton;CAA;;3620
+2262;Hanover College;Heartland;;3614
+2264;Harding University;Great American;;5885
+2271;Henderson State;Great American;;5113
+2273;Hillsdale;Great Midwest Athletic;;3729
+2274;Hiram College;Presidents';;5855
+2275;Hofstra;;;0
+2277;Houston Christian;Southland;;4424
+2278;Humboldt State;;;0
+2280;Husson;Commonwealth Coast;;3995
+2283;Benedictine University;NACC;;6284
+2286;Illinois College;Midwest;;5858
+2287;Illinois State;MVFC;;3744
+2291;Indiana-Pennsylvania;Pennsylvania State Athletic;Western;4433
+2292;Indianapolis;Great Lakes;;6040
+2294;Iowa;Big Ten;;3793
+2295;Iowa Wesleyan;;;0
+2296;Jackson State;SWAC;East;3976
+2302;John Carroll University;Ohio;;5863
+2304;Johnson C Smith;CIAA;Southern;6041
+2305;Kansas;Big 12;;3833
+2306;Kansas State;Big 12;;3636
+2309;Kent State;Mid-American;;3696
+2310;Kentucky State;SIAC;;6042
+2315;Kutztown University;Pennsylvania State Athletic;Eastern;4432
+2316;Kentucky Wesleyan;Great Midwest Athletic;;5263
+2318;La Verne;So. Cal.;;5909
+2320;Lamar;Southland;;3882
+2321;Lambuth;;;0
+2323;Lane College;SIAC;;6044
+2324;Langston University;;;0
+2325;La Salle;;;0
+2329;Lehigh;Patriot;;3741
+2331;Lenoir-Rhyne;South Atlantic;;6553
+2333;Lewis & Clark College;Northwest;;5920
+2335;Liberty;Conference USA;;3992
+2336;Limestone;South Atlantic;;4750
+2339;Lincoln (PA);CIAA;Northern;3808
+2341;Long Island University;NEC;;6043
+2347;Louisiana College;;;0
+2348;Louisiana Tech;Conference USA;;3776
+2349;UMass Lowell;;;0
+2354;Lycoming;Landmark Conference;;5925
+2355;Virginia University Of Lynchburg;;;0
+2359;Macalester;Minnesota;;5928
+2362;Manchester;Heartland;;5930
+2364;Minnesota State Mankato;Northern Sun;;3641
+2365;Mansfield University;;;0
+2366;Marian College;;;0
+2368;Marist;Pioneer;;36
+2369;Mars Hill;South Atlantic;;6046
+2371;Mary Hardin-Baylor;American Southwest;;4463
+2373;Maryville College (TN);USA South;;5932
+2377;McNeese;Southland;;3686
+2381;Menlo;;;0
+2382;Mercer;Southern;;4417
+2383;Merchant Marine Academy;NEWMAC;;5997
+2385;Mercyhurst;NEC;;4428
+2390;Miami;ACC;;3948
+2392;Michigan Tech;GLIAC;;3927
+2393;Middle Tennessee;Conference USA;;3725
+2394;Middlebury;NESCAC;;6079
+2395;Midwestern State;Lone Star;;6049
+2396;Miles College;SIAC;;6027
+2398;Millsaps;Southern Athletic;;6081
+2399;Minnesota Morris;Upper Midwest;;6082
+2400;Mississippi Valley State;SWAC;East;3896
+2401;Mississippi College;Gulf South;;6053
+2402;Missouri S&T;Great Lakes;;3609
+2403;Missouri Southern State;Mid America;;6054
+2405;Monmouth;CAA;;5389
+2413;Morehead State;Pioneer;;3774
+2415;Morgan State;MEAC;;3762
+2416;Morningside College;;;0
+2419;Mount St. Joseph;Heartland;;6088
+2422;Muhlenberg;Centennial;;6089
+2424;New Mexico Highlands;Rocky Mountain;;6059
+2426;Navy;American Athletic;;3852
+2428;North Carolina Central;MEAC;;3862
+2429;Charlotte;American Athletic;;4418
+2433;UL Monroe;Sun Belt;West;3817
+2437;Nebraska-Omaha;;;0
+2438;Nebraska-Kearney;Mid America;;6057
+2439;UNLV;Mountain West;;6501
+2440;Nevada;Mountain West;;3816
+2441;New Haven;NEC;;6058
+2442;College Of New Jersey;New Jersey;;5824
+2444;Newberry;South Atlantic;;3926
+2447;Nicholls;Southland;;3779
+2448;North Carolina A&T;CAA;;3603
+2449;North Dakota State;MVFC;;3714
+2450;Norfolk State;MEAC;;3991
+2453;North Alabama;UAC;;4133
+2458;Northern Colorado;Big Sky;;3856
+2459;Northern Illinois;Mid-American;;3764
+2460;Northern Iowa;MVFC;;3967
+2464;Northern Arizona;Big Sky;;2023
+2466;Northwestern State;Southland;;3963
+2467;Norwich;NEWMAC;;6095
+2471;Northwestern (IA);;;0
+2475;Occidental;So. Cal.;;0
+2477;Ohio Dominican;Great Midwest Athletic;;3870
+2483;Oregon;Big Ten;;3626
+2486;Pacific Lutheran;Northwest;;6102
+2487;Pace;Northeast 10;;6066
+2488;Paine;;;0
+2502;Portland State;Big Sky;;4765
+2504;Prairie View A&M;SWAC;West;5238
+2506;Presbyterian;Pioneer;;3627
+2508;Puget Sound;Northwest;;6104
+2509;Purdue;Big Ten;;3907
+2516;Randolph-Macon;Old Dominion;;6105
+2519;Rhodes College;Southern Athletic;;6108
+2523;Robert Morris;NEC;;3777
+2524;Rockford;NACC;;6110
+2528;Rensselaer;Liberty League;;6107
+2529;Sacred Heart;FCS Independents;;3668
+2532;Salisbury;New Jersey;;6114
+2534;Sam Houston;Conference USA;;3647
+2535;Samford;Southern;;3925
+2542;Savannah St;SIAC;;3952
+2545;SE Louisiana;Southland;;3944
+2546;Southeast Missouri State;Big South-OVC;;7003
+2551;Shaw;CIAA;Southern;6068
+2553;Sewanee;Southern Athletic;;3823
+2557;Coast Guard;NEWMAC;;5822
+2559;Shippensburg;Pennsylvania State Athletic;Eastern;4429
+2560;Shorter;Carolinas;;4015
+2561;Siena;;;0
+2562;Adrian;;;0
+2564;Simpson College (IA);American Rivers;;3635
+2567;SMU;ACC;;3735
+2568;Southern Arkansas;Great American;;5891
+2569;South Carolina State;MEAC;;3864
+2570;CSU Pueblo;Rocky Mountain;;4852
+2571;South Dakota State;MVFC;;5237
+2572;Southern Miss;Sun Belt;West;3815
+2579;South Carolina;SEC;;3994
+2582;Southern;SWAC;West;3599
+2583;Southern Connecticut State;Northeast 10;;6071
+2584;Southern Oregon;;;0
+2586;Southwest Baptist;Great Lakes;;3878
+2587;Southwest Minnesota State;Northern Sun;;6072
+2588;Southwestern University;Southern Athletic;;6118
+2591;St Ambrose University  Iowa;;;0
+2594;St. Cloud State;;;0
+2595;St Francis Illinois;;;0
+2598;St. Francis (PA);NEC;;3694
+2600;Saint John's (MN);Minnesota;;5117
+2601;St. Joseph's (IN);Great Lakes;;0
+2608;St. Mary's (CA);;;0
+2611;St. Paul's College;;;0
+2612;St. Peter's;;;0
+2614;Saint Vincent;Presidents';;3677
+2615;St. Xavier IL;;;0
+2617;Stephen F. Austin;Southland;;3756
+2619;Stony Brook;CAA;;3788
+2623;Missouri State;Conference USA;;3878
+2627;Tarleton State;UAC;;3827
+2628;TCU;Big 12;;3616
+2630;UT Martin;Big South-OVC;;3748
+2633;Tennessee;SEC;;3853
+2634;Tennessee State;Big South-OVC;;3810
+2635;Tennessee Tech;Big South-OVC;;3962
+2636;UTSA;American Athletic;;3604
+2637;Texas College;;;0
+2638;UTEP;Conference USA;;3946
+2639;Texas Lutheran;Southern Collegiate Athletic;;6125
+2640;Texas Southern;SWAC;West;3631
+2641;Texas Tech;Big 12;;3784
+2643;The Citadel;Southern;;3782
+2644;Thiel;Presidents';;6128
+2646;Thomas More College;Great Midwest Athletic;;6129
+2649;Toledo;Mid-American;;3739
+2651;Trine University;Michigan;;6130
+2652;Trinity (IL);;;0
+2653;Troy;Sun Belt;West;3975
+2654;Truman State;Great Lakes;;6077
+2655;Tulane;American Athletic;;4729
+2657;Tuskegee;SIAC;;4747
+2658;Texas A&M-Kingsville;Lone Star;;6076
+2666;Urbana;;;0
+2667;Ursinus;Centennial;;6136
+2673;Valdosta State;Gulf South;;4851
+2674;Valparaiso;Pioneer;;3655
+2676;Virginia Union;CIAA;Northern;6032
+2678;VMI;Southern;;3597
+2681;Wagner;NEC;;3979
+2682;Walsh;Great Midwest Athletic;;3718
+2683;Warner University;;;0
+2685;Wartburg;American Rivers;;6137
+2686;Washington & Jefferson;Presidents';;6139
+2687;Washburn;Mid America;;6034
+2688;Washington and Lee;Old Dominion;;6138
+2691;Webber International;;;0
+2692;Weber State;Big Sky;;3942
+2695;West Alabama;Gulf South;;3957
+2698;West Georgia;UAC;;5888
+2699;West Liberty;Mountain East;;5886
+2700;McDaniel College;Centennial;;3922
+2701;Montana-Western;;;0
+2702;Western New England;Commonwealth Coast;;6143
+2703;Western New Mexico;Lone Star;;3633
+2704;West Texas A&M;Lone Star;;5884
+2706;West Virginia Institute Of Tech;;;0
+2707;West Virginia State;Mountain East;;5785
+2710;Western Illinois;Big South-OVC;;3746
+2711;Western Michigan;Mid-American;;3980
+2714;Western Colorado;Rocky Mountain;;5782
+2717;Western Carolina;Southern;;3704
+2721;Whitworth;Northwest;;6148
+2723;Wisconsin-River Falls;Wisconsin;;5901
+2725;Widener;Mid Atlantic;;4855
+2729;William & Mary;CAA;;3998
+2731;Williams;NESCAC;;6151
+2733;Wilmington (OH);Ohio;;6152
+2736;Winston-Salem;CIAA;Southern;3649
+2738;Wisconsin-Eau Claire;Wisconsin;;5916
+2740;Wisconsin-Lacrosse;Wisconsin;;5914
+2741;Wisconsin-Lutheran;NACC;;5913
+2743;Wisconsin-Stevens Pt;Wisconsin;;5903
+2744;Wisconsin-Stout;Wisconsin;;5900
+2745;Wisconsin-Whitewater;Wisconsin;;4854
+2746;Wittenberg;North Coast;;4757
+2747;Wofford;Southern;;3737
+2748;Wooster;North Coast;;6127
+2749;Worcester Polytechnic Institute;NEWMAC;;5899
+2750;Wright State University;;;0
+2751;Wyoming;Mountain West;;3984
+2754;Youngstown State;MVFC;;844
+2755;Grambling;SWAC;West;3902
+2757;Berry College;Southern Athletic;;4422
+2758;Howard Payne;American Southwest;;5857
+2770;MANITOBA;;;0
+2771;Merrimack;FCS Independents;;6048
+2772;Minnesota-Crookston;;;0
+2776;Salve Regina;NEWMAC;;6115
+2779;St. Lawrence;Liberty League;;6113
+2781;Brockport;Empire 8;;6126
+2782;Cortland;Empire 8;;5125
+2790;Albion;Michigan;;5786
+2800;Alma;Michigan;;5790
+2802;Bethel (MN);Minnesota;;5804
+2803;Bryant;CAA;;3661
+2804;Chowan;Carolinas;;5220
+2805;Clark Atlanta;SIAC;;5881
+2808;Delaware Valley;Mid Atlantic;;5833
+2810;Hardin-Simmons;American Southwest;;5114
+2812;Hope College;Michigan;;3755
+2815;Lindenwood;Big South-OVC;;3749
+2816;McKendree;Great Lakes;;6047
+2817;Minnesota State Moorhead;Northern Sun;;3606
+2818;Montclair State;New Jersey;;6085
+2822;North Greenville;Carolinas;;6061
+2823;Northwestern Oklahoma State;Great American;;4763
+2824;Oklahoma Panhandle St;Independent DII;;0
+2825;Quincy;Great Lakes;;3723
+2827;Rowan;New Jersey;;6112
+2828;Shenandoah;Old Dominion;;6116
+2829;Simon Fraser;Lone Star;;3728
+2830;St. Anselm;Northeast 10;;6074
+2831;University Of St Francis IN;;;0
+2832;St. Norbert;NACC;;6121
+2834;Sul Ross State;Lone Star;;6123
+2837;East Texas A&M;Southland;;4762
+2838;Tiffin;Great Midwest Athletic;;3731
+2839;Greeneville;South Atlantic;;6078
+2841;Union College;;;0
+2842;UVA Wise;South Atlantic;;6033
+2843;Western Connecticut St;MSCAC;;6142
+2844;Wayne State (NE);Northern Sun;;6035
+2845;Waynesburg;Presidents';;6140
+2846;Wesley College;;;0
+2847;Western Washington;;;0
+2848;Western Oregon;Lone Star;;5783
+2849;Westminster (PA);Presidents';;6146
+2850;Whittier;So. Cal.;;6147
+2851;Winona State;Northern Sun;;5780
+2858;PennWest California;Pennsylvania State Athletic;Western;4436
+2860;Central Methodist;;;0
+2865;Evangel University;;;0
+2871;Kean;New Jersey;;5905
+2876;Lincoln (MO);Great Lakes;;6045
+2877;Lindsey Wilson College;;;0
+2880;St. Louis;;;0
+2882;UNC Pembroke;Carolinas;;6060
+2884;Nichols College;Commonwealth Coast;;5637
+2886;Northwood (MI);Great Midwest Athletic;;3747
+2888;Ouachita Baptist;Great American;;6065
+2890;Reinhardt University;;;0
+2891;Ripon;Midwest;;6109
+2894;Sioux Falls;Northern Sun;;6070
+2896;Southern Virginia;USA South;;6117
+2900;St. Thomas (MN);Pioneer;;5116
+2904;Southwestern Assemblies Of God;;;0
+2907;Trinity International (IL);;;0
+2909;Westfield State;MSCAC;;6144
+2911;William Jewell;Great Lakes;;7504
+2912;William Penn;;;0
+2913;Brevard College;USA South;;5807
+2916;Incarnate Word;Southland;;3734
+2919;Monmouth (IL);Midwest;;6084
+2923;Pomona Pitzer;So. Cal.;;6103
+2927;Southwestern Oklahoma State;Great American;;6073
+2930;Willamette;Northwest;;6149
+2938;Huntingdon College (AL);USA South;;3915
+2939;Jamestown College;Northern Sun;;0
+2940;Livingstone;CIAA;Southern;3612
+2948;Stillman;;;0
+2951;SUNY Maritime;NEWMAC;;3889
+2963;Case Western Reserve;Presidents';;3671
+2964;Central College;American Rivers;;5817
+2967;Framingham State;MSCAC;;3819
+2968;Gustavus Adolphus;Minnesota;;5893
+2969;Misericordia;Mid Atlantic;;6083
+2970;William Paterson;New Jersey;;6150
+2972;Plymouth State;MSCAC;;3690
+2974;Shepherd;Pennsylvania State Athletic;Eastern;5133
+2977;Trinity (CT);NESCAC;;6131
+2980;Ohio Wesleyan;North Coast;;6099
+2985;Concordia-Michigan;;;0
+2986;Fairmont State;Mountain East;;5943
+3066;Concordia University St Paul;Northern Sun;;5933
+3071;North Central College;CCIW;;980
+3077;Kentucky Christian;;;0
+3080;Waldorf College;;;0
+3099;Concordia (AL);;;0
+3100;Monterrey Tech;;;0
+3101;Utah Tech;UAC;;3745
+3110;SUNY Morrisville;Empire 8;;6087
+3111;Apprentice School;Independent DIII;;3618
+3112;Christopher Newport;New Jersey;;3879
+3130;Williamson Trade School;;;0
+3144;SOUTH;;;0
+3145;NORTH;;;0
+3146;East;;;0
+3147;West;;;0
+3161;Ohio State Newark;;;0
+3162;Alfred State;Empire 8;;3877
+3178;Ave Maria University;;;0
+3179;Point University;;;0
+3181;Shepherd Tech;;;0
+3193;American;;;0
+3194;National;;;0
+3197;NORTH FLORIDA;;;0
+3198;SOUTH FLORIDA STARS;;;0
+3209;Lindenwood Belleville;;;0
+3210;Cole College;;;0
+3211;West Memphis;;;0
+3212;University Of Mexico;;;0
+3214;Trinity Bible College;;;0
+3236;Erie;;;0
+3237;Hudson Valley;;;0
+3253;Charlotte;;;0
+3254;St. Petersburg;;;0
+5829;Doane College;;;0
+6353;Lakeland;NACC;;5918
+6584;Mcpherson College;;;0
+6845;Nebraska Wesleyan;American Rivers;;6091
+16111;Benedictine College;;;0
+101161;LYONCOLL;Southern Collegiate Athletic;;3877
+101442;CENTENARY;Southern Collegiate Athletic;;10465
+101784;ERSKINE;Carolinas;;7076
+102071;Lawrence Tech;;;0
+102118;Louisburg;;;0
+102626;Texas Wesleyan;;;0
+108354;Holland College;;;0
+108358;Phoenix;;;0
+108382;College of Idaho;;;0
+108398;Ohio Midwestern College;;;0
+109418;Finlandia University;Upper Midwest;;0
+109423;Fork Union;;;0
+109425;University of God's Chosen;;;0
+110242;West Florida;Gulf South;;10803
+110243;UT Permian Basin;Lone Star;;5917
+110254;Davenport;GLIAC;;5934
+110255;Cincinnati Christian;;;0
+110263;Morthland;;;0
+110438;Dean College;MSCAC;;5831
+111610;Laurinburg;;;0
+111674;Reading;Mid Atlantic;;5791
+111675;Biddeford;Commonwealth Coast;;6135
+111755;Middle Georgia State College;;;0
+111756;Indiana Wesleyan;;;0
+112334;Franklin Pierce;Northeast 10;;6211
+112335;Wheeling;Mountain East;;6212
+112390;Ottawa University Arizona;;;0
+121695;Bethany Co;;;0
+121696;MARIAN (IN;;;0
+121754;Bethel Col;;;0
+122666;Wilson;Carolinas;;7075
+122774;Keystone;Independent DIII;;7082
+122775;Elgin;;;0
+122776;Thaddeus Stevens;;;0
+123086;North American University;;;0
+124110;UFTL;;;0
+124179;Lincoln (CA);Independent DII;;0
+124180;Bluefield State;CIAA;Northern;6221
+124386;Little Rock;;;0
+124390;MONTANASTN;;;0
+125730;St. Thomas University (Fl);;;0
+125762;Florida Memorial University;;;0
+125974;Hilbert College;Empire 8;;7512
+126086;Post University;Northeast 10;;7422
+126110;Keiser University;;;0
+126146;Madonna University;;;0
+127078;Madonna University (Mich.);;;0
+127230;Keiser (Fl);;;0
+127946;Columbus State;;;0
+127954;Eastern University;Mid Atlantic;;7513
+127991;Roosevelt;GLIAC;;3844
+129469;Anderson (Sc);South Atlantic;;10461
+129738;Calvin University;Michigan;;10463
+129741;William Woods;;;0
+129758;Simpson University (Ca);;;0
+130180;Saint Xavier (IL);;;0
+131108;New England College;;;0
+131109;Roanoke College;;;0
+131239;University of Rio Grande;;;0
+1000000;Iowa Pre-Flight;;;0
+1000001;Denver;;;0
+1000002;Swarthmore;;;0
+1000003;Santa Clara;;;0
+1000004;San Francisco;;;0
+1000005;North Carolina Pre-Flight;;;0
+1000006;Long Beach State;;;0
+1000007;California-Santa Barbara;;;0
+1000008;Alameda Coast Guard;;;0
+1000009;Amarillo Field;;;0
+1000010;Boston University;;;0
+1000011;Bradley;;;0
+1000012;Cal State Fullerton;;;0
+1000013;Cal State Los Angeles;;;0
+1000014;Camp Grant;;;0
+1000015;Carlisle;;;0
+1000016;Centenary (LA);;;0
+1000017;Creighton;;;0
+1000018;Del Monte Pre-Flight;;;0
+1000019;Detroit Mercy;;;0
+1000020;Drury;;;0
+1000021;Erskine;;;0
+1000022;Fort Benning;;;0
+1000023;Fort Riley;;;0
+1000024;Fort Warren;;;0
+1000025;George Washington;;;0
+1000026;Georgia Pre-Flight;;;0
+1000027;Gonzaga;;;0
+1000028;Great Lakes Navy;;;0
+1000029;Haskell;;;0
+1000030;Haverford;;;0
+1000031;Jacksonville Naval Air Station;;;0
+1000032;Lombard;;;0
+1000033;Loyola (LA);;;0
+1000034;Loyola Marymount;;;0
+1000035;Lubbock Field;;;0
+1000036;Manhattan;;;0
+1000037;March Field;;;0
+1000038;Mare Island Marines;;;0
+1000039;Marquette;;;0
+1000040;Nashville;;;0
+1000041;New York University;;;0
+1000042;Norman Naval Air Station;;;0
+1000043;Oglethorpe;;;0
+1000044;Pacific;;;0
+1000045;Phillips;;;0
+1000046;Portland;;;0
+1000047;Quantico Marines;;;0
+1000048;Randolph Field;;;0
+1000049;Regis (CO);;;0
+1000050;Saint Louis;;;0
+1000051;Saint Mary's (CA);;;0
+1000053;Second Air Force;;;0
+1000054;Spring Hill;;;0
+1000055;Stevens;;;0
+1000056;Tampa;;;0
+1000057;Tennessee Medical College;;;0
+1000058;Texas-Arlington;;;0
+1000059;Union (NY);;;0
+1000060;Vermont;;;0
+1000061;Wesleyan (CT);;;0
+1000062;Whitman;;;0
+1000063;Wichita State;;;0
+1000064;Xavier;;;0
+1000065;Saint Mary's (CA) Pre-Flight;;;0
+1000066;City College of New York;;;0
+1000067;Eton;;;0
+1000068;Canada All-Stars;;;0
+1000069;McGill;;;0
+1000070;Philadelphia All-Stars;;;0
+1000071;Stevens Alumni;;;0
+1000072;Britannia;;;0
+1000073;Pennsylvania Military;;;0
+1000074;Ottawa;;;0
+1000075;Crescent A.C.;;;0
+1000076;Montreal;;;0
+1000077;Princeton Alumni;;;0
+1000078;British Club of New York;;;0
+1000079;Detroit A.C.;;;0
+1000080;Brooklyn Polytechnic Institute;;;0
+1000081;Seton Hall;;;0
+1000082;Pennsylvania Alumni;;;0
+1000083;Lewisburg A.C.;;;0
+1000084;Yale/Princeton/Harvard Grads;;;0
+1000085;Yale Alumni;;;0
+1000086;Columbia Law;;;0
+1000087;Falls of Schuylkill;;;0
+1000088;Tioga;;;0
+1000089;Andover;;;0
+1000090;Exeter;;;0
+1000091;Vineland;;;0
+1000092;Harvard Alumni;;;0
+1000093;Active Football Club;;;0
+1000094;Harvard B;;;0
+1000095;Williston;;;0
+1000096;Olympic A.C.;;;0
+1000097;Palmyra;;;0
+1000098;Wyoming Seminary;;;0
+1000099;Ridgefield A.C.;;;0
+1000100;Orange A.C.;;;0
+1000101;Boston A.C.;;;0
+1000102;Manhattan A.C.;;;0
+1000103;Swarthmore Alumni;;;0
+1000104;Columbia A.C.;;;0
+1000105;Troy Laureates;;;0
+1000106;New York A.C.;;;0
+1000107;Schuylkill Navy;;;0
+1000108;Lehigh A.C.;;;0
+1000109;Chicago A.C.;;;0
+1000110;Connecticut Literary;;;0
+1000111;Fall River;;;0
+1000112;Berkeley A.C.;;;0
+1000113;St. John's (Maryland);;;0
+1000114;Princeton A.C.;;;0
+1000115;Montclair A.C.;;;0
+1000116;New York Law;;;0
+1000117;Boston Latin High;;;0
+1000118;Syracuse A.C.;;;0
+1000119;Boston English High;;;0
+1000120;Lake View High;;;0
+1000121;Temperance A.C.;;;0
+1000122;Chicago YMCA;;;0
+1000123;Hyde Park High;;;0
+1000124;Michigan A.C.;;;0
+1000125;Minnesota Alumni;;;0
+1000126;University Club of Chicago;;;0
+1000127;Englewood High;;;0
+1000128;Englewood YMCA;;;0
+1000129;Mount Hermon;;;0
+1000130;Doane;;;0
+1000131;Baker;;;0
+1000132;Kansas City A.C.;;;0
+1000133;Pittsburgh A.C.;;;0
+1000134;Harvard Freshmen;;;0
+1000135;Volunteer A.C.;;;0
+1000136;Denver A.C.;;;0
+1000137;Greenfield;;;0
+1000138;Lawrenceville;;;0
+1000139;Dean Academy;;;0
+1000140;Bankers A.C.;;;0
+1000141;Yale Freshmen;;;0
+1000142;Armour;;;0
+1000143;Pastime A.C.;;;0
+1000144;Chicago Dining Club;;;0
+1000145;Manual Training High;;;0
+1000146;St. John's M.A.;;;0
+1000147;Camp Adams;;;0
+1000148;C.M.T.S.;;;0
+1000149;Michigan Military Academy;;;0
+1000150;Indianapolis Artillery;;;0
+1000151;Rush Medical;;;0
+1000152;Evanston High;;;0
+1000153;Olivet;;;0
+1000154;Hartford;;;0
+1000155;F.A.A.;;;0
+1000156;Case;;;0
+1000157;Prairie A.C.;;;0
+1000158;Hyde Park;;;0
+1000159;Laureate Boat Club;;;0
+1000160;Reliance A.C.;;;0
+1000161;Salt Lake YMCA;;;0
+1000162;Butte A.C.;;;0
+1000163;Eureka;;;0
+1000164;Newton A.C.;;;0
+1000165;Minneapolis Central High;;;0
+1000166;Yale Consolidated;;;0
+1000167;Elizabeth A.C.;;;0
+1000168;South Berwick;;;0
+1000169;Western Reserve;;;0
+1000170;Sioux City A.C.;;;0
+1000171;Minneapolis Boat Club;;;0
+1000172;Illinois Cycling Club;;;0
+1000173;Adelbert;;;0
+1000174;Princeton Seminary;;;0
+1000175;St. Steven's;;;0
+1000176;Duquesne A.C.;;;0
+1000177;Pittsfield A.C.;;;0
+1000178;Hopkinson;;;0
+1000179;Amherst YMCA;;;0
+1000180;Baltimore A.C.;;;0
+1000181;Wheaton High;;;0
+1000182;Minneapolis South High;;;0
+1000183;Worcester A.C.;;;0
+1000184;Greer;;;0
+1000185;Chicago Alumni;;;0
+1000186;Hahnemann Medical;;;0
+1000187;Northwestern Academy;;;0
+1000188;Grand Rapids High;;;0
+1000189;Madison High;;;0
+1000190;Physicians & Surgeons;;;0
+1000191;Pennsylvania Reserves;;;0
+1000192;Bennett Medical;;;0
+1000193;Mount Airy Deaf School;;;0
+1000194;Maryland A.C.;;;0
+1000195;New Jersey A.C.;;;0
+1000196;White Squadron;;;0
+1000197;York YMCA;;;0
+1000198;Phoenix A.C.;;;0
+1000199;Williamsport;;;0
+1000200;Newtowne A.C.;;;0
+1000201;Pennsylvania College;;;0
+1000202;Lancaster Crescents;;;0
+1000203;Mount St. Mary's;;;0
+1000204;Maryland-Baltimore;;;0
+1000205;Northwestern Alumni;;;0
+1000206;Connecticut-Waterbury;;;0
+1000207;Wisconsin Alumni;;;0
+1000208;Purdue Alumni;;;0
+1000209;Ohio Medical;;;0
+1000210;Northwest Division High;;;0
+1000211;Wisconsin-Whitewater;;;0
+1000212;Austin High;;;0
+1000213;Bradford National Guard;;;0
+1000214;Philaldelphia YMCA;;;0
+1000215;Dixon;;;0
+1000216;Illinois Alumni;;;0
+1000217;Campello;;;0
+1000218;Portland A.C.;;;0
+1000219;West Division High;;;0
+1000220;Panora;;;0
+1000221;Northwestern Dental;;;0
+1000222;Walton;;;0
+1000223;Western (Iowa);;;0
+1000224;Lake Forest Academy;;;0
+1000225;Shamokin;;;0
+1000226;Lake Forest Alumni;;;0
+1000227;Shattuck;;;0
+1000228;Fitchburg YMCA;;;0
+1000229;South Side Academy;;;0
+1000230;Waukegan High;;;0
+1000231;Newark A.C.;;;0
+1000232;Medford A.C.;;;0
+1000233;Pontiac A.C.;;;0
+1000234;Phoenix Indians;;;0
+1000235;Cortland State;;;0
+1000236;St. Paul Central High;;;0
+1000237;North Division High;;;0
+1000238;Sacred Heart (Wisconsin);;;0
+1000239;Des Moines Baptist;;;0
+1000240;Grinnell Alumni;;;0
+1000241;Indiana Alumni;;;0
+1000242;Worcester Academy;;;0
+1000243;Lincoln High;;;0
+1000244;Goshen;;;0
+1000245;Nebraska Alumni;;;0
+1000246;St. Lawrence;;;0
+1000247;S.B. Howard Park;;;0
+1000248;La Salle;;;0
+1000249;Vincennes;;;0
+1000250;Camp Preble;;;0
+1000251;Kansas City Medical;;;0
+1000252;Tarkio;;;0
+1000253;Needham;;;0
+1000254;Homestead A.C.;;;0
+1000255;Fort Sheridan;;;0
+1000256;Rockford YMCA;;;0
+1000257;American Osteopath;;;0
+1000258;South Bend A.C.;;;0
+1000259;Milwaukee Medical;;;0
+1000260;Vermont Methodist Seminary;;;0
+1000261;Marion Sims;;;0
+1000262;Still;;;0
+1000263;Chicago College;;;0
+1000264;Medico-Chirurgical;;;0
+1000265;Elgin Academy;;;0
+1000266;SMTS;;;0
+1000267;Chicago Medical;;;0
+1000268;Clarkson;;;0
+1000269;Des Moines;;;0
+1000270;Philadelphia A.C.;;;0
+1000271;Burlingame A.C.;;;0
+1000272;Syracuse Alumni;;;0
+1000273;Athens A.C.;;;0
+1000274;St. Paul's (New Hampshire);;;0
+1000275;Newburyport A.C.;;;0
+1000276;Rock Island A.C.;;;0
+1000277;Dickinson Seminary;;;0
+1000278;Freeport High;;;0
+1000279;Steelton YMCA;;;0
+1000280;Boulder High;;;0
+1000281;Colorado Springs High;;;0
+1000282;Oak Ridge;;;0
+1000283;Golden High;;;0
+1000284;Grinnell High;;;0
+1000285;Mooney;;;0
+1000286;Onondaga;;;0
+1000287;Chicago Dental;;;0
+1000288;Bingham;;;0
+1000289;Denver Manual High;;;0
+1000290;St. Albans;;;0
+1000291;Birmingham High;;;0
+1000292;Quincy A.C.;;;0
+1000293;King;;;0
+1000294;Marion;;;0
+1000295;Central (Kentucky);;;0
+1000296;Tulane Alumni;;;0
+1000297;Transylvania;;;0
+1000298;Wisconsin-Oshkosh;;;0
+1000299;East Denver High;;;0
+1000300;Longmont High;;;0
+1000301;Tennessee-Memphis;;;0
+1000302;Trinity (Texas);;;0
+1000303;American Medical;;;0
+1000304;Washington YMCA;;;0
+1000305;Charleston;;;0
+1000306;Waterton;;;0
+1000307;Pueblo YMCA;;;0
+1000308;West Denver High;;;0
+1000309;Central Academy;;;0
+1000310;North Denver High;;;0
+1000311;East Des Moines High;;;0
+1000312;Minneapolis Eastern High;;;0
+1000313;Highland Park;;;0
+1000314;Beloit High;;;0
+1000315;Grand Island;;;0
+1000316;Emporia College;;;0
+1000317;Columbia Alumni;;;0
+1000318;Columbia YMCA;;;0
+1000319;Montgomery A.C.;;;0
+1000320;Missouri-Rolla;;;0
+1000321;Chilocco;;;0
+1000322;Texas Deaf School;;;0
+1000323;Omaha Light Guards;;;0
+1000324;Welch Neck High;;;0
+1000325;Mercersburg Academy;;;0
+1000326;Fort Worth;;;0
+1000327;Watertown;;;0
+1000328;Kingfisher;;;0
+1000329;Hedding;;;0
+1000330;Colorado College Alumni;;;0
+1000331;Daniel Baker;;;0
+1000332;Shurtleff;;;0
+1000333;New York Naval Militia;;;0
+1000334;Pueblo High;;;0
+1000335;Savannah A.C.;;;0
+1000336;Bellevue;;;0
+1000337;Peoria Socials A.C.;;;0
+1000339;Lawton;;;0
+1000340;Sherman;;;0
+1000341;Twin Cities Central High;;;0
+1000342;Friends;;;0
+1000343;Rockford High;;;0
+1000344;Colorado Alumni;;;0
+1000345;McDaniel;;;0
+1000346;Williams Alumni;;;0
+1000347;Augustana (South Dakota);;;0
+1000348;Indiana Medical;;;0
+1000349;Camp McPherson;;;0
+1000350;Jefferson Medical;;;0
+1000351;Georgetown (Kentucky);;;0
+1000352;Marine Officers;;;0
+1000353;Camp McKinley;;;0
+1000354;Kents Hill;;;0
+1000355;Lincoln Medical;;;0
+1000356;Norfolk A.C.;;;0
+1000357;Shreveport A.C.;;;0
+1000358;Toledo A.C.;;;0
+1000359;Union (Tennessee);;;0
+1000360;Jersey Shore;;;0
+1000361;Hampton A.C.;;;0
+1000362;Augusta Military Academy;;;0
+1000363;Geneva;;;0
+1000364;Culver;;;0
+1000365;St. Thomas;;;0
+1000366;Pensacola A.C.;;;0
+1000367;Pennsylvania Railroad YMCA;;;0
+1000368;Marshalltown;;;0
+1000369;William Jewell;;;0
+1000370;Twin Cities High;;;0
+1000371;Westminster (Pennsylvania);;;0
+1000372;Wendell Phillips High;;;0
+1000373;Houston YMCA;;;0
+1000375;Company I;;;0
+1000377;Hebron Academy;;;0
+1000378;Buckner Business College;;;0
+1000379;Actual Business College;;;0
+1000380;St. Viator;;;0
+1000381;Tennessee Deaf School;;;0
+1000382;Fort Ethan Allen;;;0
+1000383;Roanoke;;;0
+1000384;Westminster (Missouri);;;0
+1000385;North Georgia;;;0
+1000386;American;;;0
+1000387;Austin;;;0
+1000388;Moline A.C.;;;0
+1000389;Pittsburgh Lyceum;;;0
+1000390;Charles City;;;0
+1000391;Fort Douglas;;;0
+1000392;Northwestern (Wisconsin);;;0
+1000393;Massilon A.C.;;;0
+1000394;Butler YMCA;;;0
+1000395;Cheyenne High;;;0
+1000396;Canton A.C.;;;0
+1000397;USS Washington;;;0
+1000398;Hastings;;;0
+1000399;26th Infantry;;;0
+1000400;St. Mary's (Kansas);;;0
+1000401;Brayton;;;0
+1000402;Niagara;;;0
+1000403;Monroe A.C.;;;0
+1000404;Gordon;;;0
+1000405;West Texas Military;;;0
+1000406;Grove City;;;0
+1000407;Kansas City Veterinary;;;0
+1000408;Bellefonte Academy;;;0
+1000409;Altoona A.C.;;;0
+1000410;Peru State;;;0
+1000411;Ogden High;;;0
+1000412;Jefferson;;;0
+1000413;Tennessee Military;;;0
+1000414;Salt Lake High;;;0
+1000415;Drake Alumni;;;0
+1000416;Newton High;;;0
+1000417;St. Vincent's (California);;;0
+1000418;Utah Alumni;;;0
+1000419;Multnomah A.C.;;;0
+1000420;Havana University;;;0
+1000421;Conway Hall;;;0
+1000422;Wetumpka;;;0
+1000423;Stroudsburg;;;0
+1000424;New Orleans Gym Club;;;0
+1000425;Warrenton Preparatory;;;0
+1000426;Superba A.C.;;;0
+1000427;Leander Clarke;;;0
+1000428;Eastern (Virginia);;;0
+1000429;Castle Heights;;;0
+1000430;Jackson Br.-New Orleans;;;0
+1000431;Baltimore;;;0
+1000432;Camp Meyer;;;0
+1000433;Wisconsin Freshmen;;;0
+1000434;North Carolina Medical;;;0
+1000435;James Millikin;;;0
+1000436;Ouachita;;;0
+1000437;Fishburne M.A.;;;0
+1000438;Morganton Mutes;;;0
+1000439;Independence A.C.;;;0
+1000440;Birmingham;;;0
+1000441;Virginia Boat Club;;;0
+1000442;Barnes Medical;;;0
+1000443;Washington (Maryland);;;0
+1000444;Norman Park;;;0
+1000445;Laramie High;;;0
+1000446;Athens;;;0
+1000447;Porter Military;;;0
+1000448;Vanderbilt Alumni;;;0
+1000449;11th Cavalry;;;0
+1000450;Port Royal;;;0
+1000451;Camp Russell;;;0
+1000453;West End Amateurs;;;0
+1000454;Mount Carmel All-Stars;;;0
+1000455;USS Franklin;;;0
+1000456;Parris Island Marines;;;0
+1000457;Oklahoma City;;;0
+1000458;Havana A.C.;;;0
+1000460;Locust Grove;;;0
+1000461;Sewanee Medical;;;0
+1000462;St. Bonaventure;;;0
+1000463;Marshall School;;;0
+1000464;Denver Alumni;;;0
+1000465;Seamen Gunners;;;0
+1000466;Memphis High;;;0
+1000467;Harrisburg A.C.;;;0
+1000468;Blountsville Agricultural;;;0
+1000469;Anderson;;;0
+1000470;Georgia Medical;;;0
+1000471;Horner;;;0
+1000472;Sterling A.C.;;;0
+1000473;Alabama Southern;;;0
+1000474;Morgan;;;0
+1000475;Wyoming Alumni;;;0
+1000476;Fort Leavenworth;;;0
+1000477;Harvard Law;;;0
+1000478;Nebraska Wesleyan;;;0
+1000479;Charleston Navy;;;0
+1000480;Norfolk Blues;;;0
+1000481;Alabama Presbyterian;;;0
+1000482;Parsons (Iowa);;;0
+1000483;Kearney;;;0
+1000484;Winchester;;;0
+1000485;Meteor A.C.;;;0
+1000486;Columbia College;;;0
+1000487;Virginia Medical;;;0
+1000488;Latrobe A.C.;;;0
+1000489;Vigilant A.C.;;;0
+1000490;Morris Harvey;;;0
+1000491;Dallas;;;0
+1000492;Harry Hillman Academy;;;0
+1000493;Southwestern (Kansas);;;0
+1000494;Vicksburg A.C.;;;0
+1000495;Bethel;;;0
+1000496;Riverside;;;0
+1000497;Mount Pleasant;;;0
+1000498;St. Mary's (Texas);;;0
+1000499;Toronto All-Stars;;;0
+1000500;Catholic;;;0
+1000501;Utah State Alumni;;;0
+1000502;Logan All-Stars;;;0
+1000503;Staats A.C.;;;0
+1000504;Tampa A.C.;;;0
+1000505;Vedado A.C.;;;0
+1000506;Central (Iowa);;;0
+1000507;Davis & Elkins;;;0
+1000508;Florida Southern;;;0
+1000509;10th District A.C.;;;0
+1000510;Marion County High;;;0
+1000511;Virginia Tech Alumni;;;0
+1000512;Alma;;;0
+1000513;Cal Poly-Pomona;;;0
+1000514;Christian Brothers;;;0
+1000515;Newberry A.C.;;;0
+1000516;Missouri-Kansas City;;;0
+1000517;Machinists Mates;;;0
+1000518;North Alabama A.C.;;;0
+1000519;South Denver High;;;0
+1000521;Tonkawa Preparatory;;;0
+1000522;Oklahoma Mines;;;0
+1000523;New England All-Stars;;;0
+1000524;Kansas Wesleyan;;;0
+1000525;Ellsworth;;;0
+1000526;Chamberlain Hunt;;;0
+1000527;St. Paul;;;0
+1000528;Florence YMCA;;;0
+1000531;Reina Mercedes;;;0
+1000532;Granite High;;;0
+1000533;Richmond Blues;;;0
+1000534;Montana Tech;;;0
+1000535;Clemson Freshmen;;;0
+1000536;Olympic Club;;;0
+1000537;Originals A.C.;;;0
+1000538;Oregon State Alumni;;;0
+1000539;Denver Freshmen;;;0
+1000540;Meridian;;;0
+1000541;West Logan High;;;0
+1000543;Chick Springs Military;;;0
+1000544;Ballard Meteors;;;0
+1000545;Georgia Tech B;;;0
+1000546;Bremerton Navy;;;0
+1000547;Bailey Military;;;0
+1000548;Georgia B;;;0
+1000549;47th Infantry;;;0
+1000550;Camp Logan;;;0
+1000551;7th Infantry;;;0
+1000552;Army Ambulance Corps;;;0
+1000553;Kiski Preparatory;;;0
+1000554;Ohio Am. Corp.;;;0
+1000555;Illinois Medical;;;0
+1000556;Camp Wadsworth;;;0
+1000557;1st Texas Artillery;;;0
+1000558;Navy Hospital Corps;;;0
+1000559;Camp Lyons;;;0
+1000560;Vancouver Barracks;;;0
+1000561;Utah Field Artillery;;;0
+1000562;362nd Infantry;;;0
+1000563;Washington Artillery;;;0
+1000564;Camp Funston;;;0
+1000565;Navy Reserves;;;0
+1000566;2nd Texas 132nd Infantry;;;0
+1000567;Camp Devens;;;0
+1000568;League Island Navy;;;0
+1000569;Camp MacAurthur;;;0
+1000570;Newport Navy;;;0
+1000571;111th Ambulance;;;0
+1000572;Camp Gordon;;;0
+1000573;Camp Sherman;;;0
+1000574;Camp Lee;;;0
+1000575;Camp Doniphan;;;0
+1000576;Camp Sevier;;;0
+1000577;Camp Pike;;;0
+1000578;Chanute Field;;;0
+1000579;Camp MacDowell;;;0
+1000580;Carruthers Field;;;0
+1000581;Goat Island Navy;;;0
+1000582;Presidio of San Francisco;;;0
+1000583;Chicago Naval Reserve;;;0
+1000584;Fremont Ammuntion;;;0
+1000585;Overland Station;;;0
+1000586;Ream Field;;;0
+1000587;Penn Radio School;;;0
+1000588;Crane J.C.;;;0
+1000589;Camp Greenleaf;;;0
+1000590;MacAurthur Field;;;0
+1000591;Camp Baker;;;0
+1000592;USS Minnesota;;;0
+1000593;Pelham Bay Navy;;;0
+1000594;Camp Travis;;;0
+1000595;U.S. Marines;;;0
+1000596;Belmont A.C.;;;0
+1000597;Barron Field;;;0
+1000598;Camp Griffin;;;0
+1000599;Camp Hancock;;;0
+1000600;48th Infantry;;;0
+1000601;Carleton-St. Olaf;;;0
+1000602;Newport NTS;;;0
+1000603;Philadelphia Naval Yard;;;0
+1000604;Navy Transport;;;0
+1000605;Camp Humphreys;;;0
+1000606;Loyola Academy;;;0
+1000607;Camp Taylor;;;0
+1000608;Kelly Field;;;0
+1000609;Mare Island Navy;;;0
+1000610;St. Helena NTS;;;0
+1000611;Post Field;;;0
+1000612;Foundation;;;0
+1000613;Payne Field;;;0
+1000614;Hoboken Navy;;;0
+1000615;Love Field;;;0
+1000616;Wissahickon Barracks;;;0
+1000617;St. Joseph's (Pennsylvania);;;0
+1000618;Camp Dodge;;;0
+1000619;Camp Harrison;;;0
+1000620;Mather Field;;;0
+1000621;Camp Shelby;;;0
+1000622;Norfolk Navy;;;0
+1000623;Omaha Balloon;;;0
+1000624;Standifer Shipbuilders;;;0
+1000625;Camp Mabry;;;0
+1000626;Camp Greene;;;0
+1000627;Park Field;;;0
+1000628;Fort Oglethorpe;;;0
+1000629;Scott Field;;;0
+1000630;Lieutenants;;;0
+1000631;Fort Des Moines;;;0
+1000632;Garden City;;;0
+1000633;2nd Developmemt Regiment;;;0
+1000634;Cleveland Naval Reserves;;;0
+1000635;Camp Perry;;;0
+1000636;San Pedro Navy;;;0
+1000637;Balboa NTS;;;0
+1000638;USS Utah;;;0
+1000639;Norfolk Navy Yard;;;0
+1000640;Burleson;;;0
+1000641;Rusk;;;0
+1000642;Norfolk Navy Base;;;0
+1000643;Fort Jackson;;;0
+1000644;Wesley;;;0
+1000645;Decatur Baptist;;;0
+1000646;Hampton Road;;;0
+1000647;Rooks;;;0
+1000648;USS Boston;;;0
+1000649;New York State;;;0
+1000650;Pacific (Oregon);;;0
+1000651;USS New York;;;0
+1000652;USS Mercy;;;0
+1000653;Hamilton A.C.;;;0
+1000654;Alabama Medical;;;0
+1000655;Sewanee Club (Virginia);;;0
+1000656;Cotton City A.C.;;;0
+1000657;Pacific Fleet;;;0
+1000658;US Recup. Company;;;0
+1000659;Southern Military Academy;;;0
+1000660;Lanier;;;0
+1000661;Missouri Wesleyan;;;0
+1000662;Bryson;;;0
+1000664;Ogden A.C.;;;0
+1000665;Wake Forest Freshmen;;;0
+1000666;Chemawa;;;0
+1000667;St. Edward's;;;0
+1000668;9th Amry Corps;;;0
+1000669;Rollins;;;0
+1000670;Carlstrom Field;;;0
+1000671;DePaul;;;0
+1000672;Albertson;;;0
+1000673;Pearl Harbor;;;0
+1000674;Piedmont;;;0
+1000675;Atlantic Christian;;;0
+1000676;USS Mississippi;;;0
+1000677;3rd Army Corps;;;0
+1000678;Southern California Alumni;;;0
+1000679;Southern Methodist Freshmen;;;0
+1000680;Talladega;;;0
+1000681;Montana Wesleyan;;;0
+1000682;Lynchburg;;;0
+1000683;USS Idaho;;;0
+1000684;American Legion;;;0
+1000685;Thiel;;;0
+1000686;Southern College;;;0
+1000687;California Alumni;;;0
+1000688;Norfolk Fire Department;;;0
+1000689;Fort Bragg;;;0
+1000690;California Tech;;;0
+1000691;Gonzaga Alumni;;;0
+1000692;Carroll (Montana);;;0
+1000693;Wilmington;;;0
+1000694;Wyoming Faculty;;;0
+1000695;Colorado State Freshmen;;;0
+1000696;Hawaii All-Stars;;;0
+1000697;West Seattle A.C.;;;0
+1000698;Northeastern Oklahoma State;;;0
+1000699;Clarke Memorial;;;0
+1000700;USS Maryland;;;0
+1000701;Drexel;;;0
+1000702;Centerville (Butte);;;0
+1000703;Scout Fleet;;;0
+1000704;Providence;;;0
+1000705;Intermountain;;;0
+1000706;Canisius;;;0
+1000707;Englewood;;;0
+1000708;USS Oklahoma;;;0
+1000709;Louisiana State Freshmen;;;0
+1000710;Los Angeles A.C.;;;0
+1000711;USS New Mexico;;;0
+1000712;Loyola (Chicago);;;0
+1000713;Loyola (Baltimore);;;0
+1000714;Schuylkill;;;0
+1000715;Ozarks;;;0
+1000716;Hastings State;;;0
+1000717;Montezuma;;;0
+1000718;Loras;;;0
+1000719;High Point;;;0
+1000720;YMI;;;0
+1000721;West Coast Army;;;0
+1000722;USS Tennessee;;;0
+1000723;Anaconda Anodes;;;0
+1000724;Ellensburg;;;0
+1000725;Scranton;;;0
+1000726;20th Infantry;;;0
+1000727;1st Infantry;;;0
+1000728;Edmond Tech;;;0
+1000729;St. Louis Alumni-Hawaii;;;0
+1000730;Texas Military;;;0
+1000731;UAY All-Stars;;;0
+1000732;El Paso National Guard;;;0
+1000733;Sacaton Indians;;;0
+1000734;St. Mary's (Minnesota);;;0
+1000735;Oklahoma Teachers;;;0
+1000736;University of Mexico;;;0
+1000737;New Mexico Military;;;0
+1000738;Oregon College;;;0
+1000739;Eastern Arizona J.C.;;;0
+1000740;Arizona All-Stars;;;0
+1000741;West Coast Navy;;;0
+1000743;King George;;;0
+1000744;Casa Blanca Indians;;;0
+1000745;San Diego Marines;;;0
+1000746;New Mexico Tech;;;0
+1000747;Notre Dame B;;;0
+1000748;Bridgewater;;;0
+1000749;Phoenix All-Stars;;;0
+1000750;Los Angeles Junior College;;;0
+1000751;Dixie;;;0
+1000752;Evansville;;;0
+1000753;Columbia (Oregon);;;0
+1000754;North Dakota Teachers;;;0
+1000755;Fort Lewis College;;;0
+1000756;St. Benedict;;;0
+1000757;Tennessee Wesleyan;;;0
+1000758;Kamehameha Alumni;;;0
+1000759;Newport News;;;0
+1000760;Texas Wesleyan;;;0
+1000761;Wayne State;;;0
+1000762;Hiwassee;;;0
+1000763;St. Vincent's (Pennsylvania);;;0
+1000764;Upsala;;;0
+1000765;Rockhurst;;;0
+1000766;Moffett Field;;;0
+1000767;Camp Davis;;;0
+1000768;Fort Ord;;;0
+1000769;Camp Haan;;;0
+1000770;260th Coast Artillery;;;0
+1000771;Blackland Field;;;0
+1000772;Kirtland Field;;;0
+1000773;Camp Pickett;;;0
+1000774;Corpus Christi NAS;;;0
+1000775;Colorado Springs Field;;;0
+1000776;Fort Monmouth;;;0
+1000777;Fort Knox;;;0
+1000778;Lakehurst NAS;;;0
+1000779;Idaho Marines;;;0
+1000780;Waco Field;;;0
+1000781;Second Air Force (Washington);;;0
+1000782;Albuquerque Field;;;0
+1000783;Pensacola NAS;;;0
+1000784;Fort Totten;;;0
+1000785;Manhattan Beach Coast Guard;;;0
+1000786;Spence Field;;;0
+1000787;Daniel Field;;;0
+1000788;Santa Ana Field;;;0
+1000789;Camp Lejeune;;;0
+1000790;Lowry Field;;;0
+1000791;Richmond Field;;;0
+1000792;Sampson NTS;;;0
+1000793;Curtis Bay Coast Guard;;;0
+1000794;Pleasanton Navy;;;0
+1000795;Bryan Field;;;0
+1000796;Pacific All-Stars;;;0
+1000797;Memphis Navy;;;0
+1000798;Monticello Navy;;;0
+1000799;Salt Lake Field;;;0
+1000800;Louisiana Army STU;;;0
+1000801;San Diego Navy;;;0
+1000802;South Plains Field;;;0
+1000803;Camp Kilmer;;;0
+1000804;Greenville Field;;;0
+1000805;Ottumwa Pre-Flight;;;0
+1000806;Charleston Coast Guard;;;0
+1000807;Pomona Ordinance Base;;;0
+1000808;Bainbridge NTS;;;0
+1000809;Greensboro Field;;;0
+1000810;Yuma Field;;;0
+1000811;Norfolk Marines;;;0
+1000812;Washington Redskins (NFL);;;0
+1000813;Second Air Force (Colorado);;;0
+1000814;Brooklyn Tigers (NFL);;;0
+1000815;Mayport NAS;;;0
+1000816;Milligan;;;0
+1000817;Abilene Field;;;0
+1000818;Galveston Field;;;0
+1000819;Fleet City;;;0
+1000820;San Diego Bombers (PCFL);;;0
+1000821;Olathe Navy;;;0
+1000822;Jackson Field;;;0
+1000823;Fort Monroe;;;0
+1000824;Lincoln Field;;;0
+1000825;Beaumont Hospital;;;0
+1000826;Cherry Point Marines;;;0
+1000827;Fort Pierce;;;0
+1000828;El Toro Marines;;;0
+1000829;Camp Polk;;;0
+1000830;Fort Bliss;;;0
+1000831;Chatham Field;;;0
+1000832;Morris Field;;;0
+1000833;Edmonton Field;;;0
+1000834;St. Olaf;;;0
+1000835;Melville PT Boats;;;0
+1000836;Portsmouth Fleet;;;0
+1000837;New London Submarine Base;;;0
+1000838;Atlantic City NAS;;;0
+1000839;Missouri Valley;;;0
+1000840;Bunker Hill Navy;;;0
+1000841;Maxwell Field;;;0
+1000842;Brooklyn;;;0
+1000843;San Francisco Clippers (AFL);;;0
+1000844;College All-Stars;;;0
+1000845;Barksdale Field;;;0
+1000846;Camp Blanding;;;0
+1000847;Hondo Field;;;0
+1000848;Lackland Field;;;0
+1000849;Bergstrom Field;;;0
+1000850;Ellington Field;;;0
+1000851;Keesler Field;;;0
+1000852;Louisville Field;;;0
+1000853;Squantum NAS;;;0
+1000854;Camp Beale;;;0
+1000855;Kearney Field;;;0
+1000856;Bogue Field;;;0
+1000857;Berg Field;;;0
+1000858;Herington Field;;;0
+1000859;Farragut Navy;;;0
+1000860;McClellan Field;;;0
+1000861;Camp Mackall;;;0
+1000862;Dalhart Field;;;0
+1000863;Oceana NAS;;;0
+1000864;U.S. Amphibians;;;0
+1000865;Williams Field;;;0
+1000866;Camp McClelland;;;0
+1000867;Pepperdine;;;0
+1000868;Fresno State JV;;;0
+1000869;Alameda NAS;;;0
+1000870;Leilahau;;;0
+1000871;Mohawk;;;0
+1000872;Adelphi;;;0
+1000873;Midwestern Texas State;;;0
+1000874;Alliance;;;0
+1000875;San Pedro A.C.;;;0
+1000876;Texas A&M-Corpus Christi;;;0
+1000877;White Sands;;;0
+1000878;Pacific Submarines;;;0
+1000879;Camp Hood;;;0
+1000880;Camp Pendleton;;;0
+1000881;Brandeis;;;0
+1000882;Bolling Field;;;0
+1000883;Carswell AFB;;;0
+1000885;Frederick;;;0
+1000886;Parsons;;;0
+1000887;Cal State Northridge;;;0
+1000888;San Francisco State;;;0
+1000889;Hayward State;;;0
+1000890;U.S. International;;;0
+1000891;California-Riverside;;;0
+1000892;Wisconsin-Milwaukee;;;0
+1000893;Bishop;;;0
+1000894;Lincoln;;;0
+1000895;Missouri Southern;;;0
+1000896;Moorhead State;;;0
+1000897;Mankato State;;;0
+1000898;Sonoma State;;;0
+1000899;Edward Waters;;;0
+1000900;Camp Peary;;;0
+1000901;Third Air Force;;;0
+1000903;Maryland-Eastern Shore;;;0
+1000904;Wisc. Stout;;;0
+1000906;Australia;;;0
+1000907;Western Ontario;;;0
+1000908;Stillman;;;0
+1000910;Morris Brown;;;0
+1000911;Knoxville;;;0
+1000912;Concordia Canada;;;0
+1000914;Southwest State;;;0
+1000915;Alverno College;;;0
+1000916;Oregon Tech;;;0
+1000917;Cameron;;;0
+1000918;Queen's;;;0
+1000919;Salem International;;;0
+1000920;Saint Mary's;;;0
+1000921;Georgetown (KY);;;0
+1000922;Concordia College (MN);;;0
+1000923;West Virginia State;;;0
+1000924;UC Riverside;;;0
+1000925;Fisk University;;;0
+1000927;Northwestern (IA);;;0
+1000928;Central Missouri;;;0
+1000929;Broaddus College;;;0
+1000930;Salem;;;0
+1000932;Lewis;;;0
+1000933;Cisco College;;;0
+1000934;Missouri Western State;;;0
+1000935;Winston-Salem State;;;0
+1000936;City College of San Francisco;;;0
+1000937;Mississippi Gulf Coast C.C.;;;0
+1000938;Texas-Permian Basin;;;0
+1000939;Butler C.C.;;;0
+1000940;Hutchinson C.C.;;;0
+1000941;Snow College;;;0
+1000942;Independence C.C.;;;0
+1000943;Iowa Central C.C.;;;0
+1000946;Santa Rosa J.C.;;;0
+1000947;Butler C.C.;;;0
+1000948;Butler C.C.;;;0
+1000949;Blinn College;;;0
+1000950;Professional;;;0
+1000951;Professional;;;0
+1000952;College of the Canyons;;;0
+1000953;Hutchinson C.C.;;;0
+1000954;Kilgore J.C.;;;0
+1000955;Lindenwood University;;;0
+1000956;New Mexico Military Institute;;;0
+1000957;"Garden City C.C. ";;;0
+1000959;Blinn College;;;0
+1000960;College of Charleston;;;0
+1000961;Blinn College;;;0
+1000962;Blinn College;;;0
+1000963;Independence C.C.;;;0
+1000964;Independence C.C.;;;0
+1000965;Butler County (KS);;;0
+1000967;"Tyler J.C. ";;;0
+1000968;St. Thomas University;;;0
+1000969;Trinity Valley C.C.;;;0
+1000971;Limestone College;;;0
+1000972;Livingstone College;;;0
+1000973;Iowa Western C.C.;;;0
+1000977;Navarro College;;;0
+1000978;Concordia University;;;0
+1000979;Hinds C.C.;;;0
+1000980;Southwest Mississippi C.C.;;;0
+1000981;Fairfield;;;0
+1000982;Holmes C.C.;;;0
+1000983;Saint Francis (PA);;;0
+1000984;Hillsdale College;;;0
+1000985;Copiah-Lincoln C.C.;;;0
+1000986;De Anza College;;;0
+1000987;California, Pa.;;;0
+1000988;Palomar College;;;0
+1000989;Cerritos College;;;0
+1000990;Lackawanna C.C.;;;0
+1000991;Coffeyville C.C.;;;0
+1000992;Erskine College;;;0
+1000993;Lackawanna College;;;0
+1000994;Laney College;;;0
+1000995;Monash University;;;0
+1000996;Riverside C.C.;;;0
+1000997;East Mississippi C.C.;;;0
+1000998;Tufts University;;;0
+1000999;Augustana;;;0
+1001000;University of Guelph;;;0
+1001001;Shippensburg University;;;0
+1001002;"Hope ";;;0
+1001003;Saint Anselm;;;0
+1001004;Aurora University;;;0
+1001005;Franklin College;;;0
+1001006;Albany State;;;0
+1001007;Southeast Oklahoma State;;;0
+1001008;Carroll College;;;0
+1001009;Johnson C. Smith University;;;0
+1001010;Barton C.C.;;;0
+1001011;CSU-Pueblo;;;0
+1001012;Nebraska Kearney;;;0
+1001013;British Columbia;;;0
+1001014;Toronto Argonauts;;;0
+1001015;England;;;0
+1001016;Highland C.C.;;;0
+1001017;El Camino College;;;0
+1001018;Edinboro University;;;0
+1001019;Saint Francis;;;0
+1001020;Minnesota Duluth;;;0
+1001021;Itawamba C.C.;;;0
+1001022;Long Beach City College;;;0
+1001023;Mercyhurst College;;;0
+1001024;Albany;;;0
+1001025;Central Missouri State;;;0
+1001026;Albany;;;0
+1001027;"Glenville State ";;;0
+1001028;Southeastern Louisiana;;;0
+1001029;Albany;;;0
+1001030;University of Charleston;;;0
+1001031;UNC-Pembroke;;;0
+1001032;Texas-Rio Grande Valley;;;0
+1001033;UT-Rio Grande Valley;;;0
+1001034;Limestone University;;;0
+1001035;Akron Westfield Senior;;;0
+1001036;Marshall Sr.;;;0
+1001037;Shepherd University;;;0
+1001038;College of San Mateo;;;0
+1001039;East Central C.C.;;;0
+1001040;Northwest Mississippi C.C.;;;0
+1001041;Ouachita Baptist University;;;0
+1001042;Campbellsville;;;0
+1001043;Kilgore College;;;0
+1001044;King's College;;;0
+1001045;Georgia Military College Prep;;;0
+1001046;William Jewell College;;;0
+1001047;Saddleback College;;;0
+1001048;Ashland University;;;0
+1001049;UT-Rio Grande Valley (Do not use);;;0
+1001050;Mt. San Antonio College;;;0
+1001051;Trinity (Conn.);;;0
+1001052;Lake Erie College;;;0
+1001053;Georgia Military;;;0
+1001054;Northeastern Oklahoma A&M;;;0
+1001055;Northeast Mississippi C.C.;;;0

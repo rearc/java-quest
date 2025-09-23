@@ -1,0 +1,35 @@
+id;name;short_name;abbreviation;classification
+1;ACC;Atlantic Coast Conference;ACC;fbs
+4;Big 12;Big 12 Conference;B12;fbs
+5;Big Ten;Big Ten Conference;B1G;fbs
+8;SEC;Southeastern Conference;SEC;fbs
+9;Pac-12;Pac-12 Conference;PAC;fbs
+12;Conference USA;Conference USA;CUSA;fbs
+15;Mid-American;Mid-American Conference;MAC;fbs
+17;Mountain West;Mountain West Conference;MWC;fbs
+18;FBS Independents;FBS Independents;Ind;fbs
+37;Sun Belt;Sun Belt Conference;SBC;fbs
+151;American Athletic;American Athletic Conference;AAC;fbs
+201;Western;Western Conference;Western;fbs
+202;Missouri Valley;Missouri Valley Intercollegiate Athletic Association;MVIAA;fbs
+203;Rocky Mountain;Rocky Mountain Conference;RMC;fbs
+204;Southwest;Southwest Conference;SWC;fbs
+205;Pacific;Pacific Coast Conference;PCC;fbs
+206;Southern;Southern Conference;Southern;fbs
+207;Big 6;Big 6 Conference;Big 6;fbs
+208;Missouri Valley;Missouri Valley Conference;MVC;fbs
+209;Mountain State;Mountain State Athletic Conference;MSAC;fbs
+210;Big 7;Big 7 Conference;Big 7;fbs
+211;Skyline;Skyline Conference;Skyline;fbs
+212;Ivy;The Ivy League;Ivy;fbs
+213;AAWU;Athletic Association of Western Universities;AAWU;fbs
+214;Big 8;Big 8 Conference;Big 8;fbs
+215;Western Athletic;Western Athletic Conference;WAC;fbs
+216;Pac-8;Pacific 8 Conference;Pac-8;fbs
+217;PCAA;Pacific Coast Athletic Association;PCAA;fbs
+218;Southland;Southland Conference;Southland;fbs
+219;SWAC;Southwest Athletic Conference;SWAC;fbs
+220;Pac-10;Pacific 10;Pac-10;fbs
+221;Big West;Big West Conference;BW;fbs
+222;Big East;Big East Conference;BE;fbs
+223;Border;Border Intercollegiate Athletic Association;BIAA;fbs
